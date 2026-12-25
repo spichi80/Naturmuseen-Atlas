@@ -1,1 +1,236 @@
-[]
+[
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "c37c08723a7c4121ad",
+    "museum_id": "wi",
+    "title": "Hühner - unterschätztes Federvieh",
+    "before": null,
+    "after": {
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "a6d4dec317b0999cdd",
+    "museum_id": "wi",
+    "title": "Verstehe die Hühner",
+    "before": null,
+    "after": {
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "2dd7d9fc1284149529",
+    "museum_id": "wi",
+    "title": "Offenes Zeichnen im Naturmuseum",
+    "before": null,
+    "after": {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "5252430bd66a9ab8d2",
+    "museum_id": "li",
+    "title": "Lichtblicke im LandesMuseum",
+    "before": null,
+    "after": {
+      "start": "2025-12-01",
+      "end": "2026-01-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "ec9c81780b7eb298b9",
+    "museum_id": "li",
+    "title": "Typical Christmas! Christmas Traditions in Liechtenstein",
+    "before": null,
+    "after": {
+      "start": "2026-11-22",
+      "end": "2027-01-17",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "8ab3dc5333f2b5ad12",
+    "museum_id": "li",
+    "title": "ECHO - A Museum Project with People from the hpz (Special Education Centre of the Principality of Liechtenstein)",
+    "before": null,
+    "after": {
+      "start": "2026-10-01",
+      "end": "2027-02-14",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "6319cda86923581ed9",
+    "museum_id": "li",
+    "title": "The Economy of Liechtenstein",
+    "before": null,
+    "after": {
+      "start": "2026-03-26",
+      "end": "2027-02-28",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "1db744a65244f8eaa2",
+    "museum_id": "li",
+    "title": "“Nothing Happens Without Love” Silvia Ruppen’s Stamp Art",
+    "before": null,
+    "after": {
+      "start": "2026-10-29",
+      "end": "2027-04-25",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "e47672b031f1ecf887",
+    "museum_id": "li",
+    "title": "Die Luchsin HEIA",
+    "before": null,
+    "after": {
+      "start": "2026-09-03",
+      "end": "2027-08-22",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "223c73142372e5adaf",
+    "museum_id": "li",
+    "title": "WHAT WAS IMPORTANT TODAY. A Picture Chronicle by Ursula Wolf",
+    "before": null,
+    "after": {
+      "start": "2026-05-07",
+      "end": "2026-11-01",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "00e10eb35c5704aa22",
+    "museum_id": "li",
+    "title": "“My dearest love!” – Love Letters Through the Ages",
+    "before": null,
+    "after": {
+      "start": "2026-04-16",
+      "end": "2026-10-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "6c6d8b8c8b759241a7",
+    "museum_id": "li",
+    "title": "Naturjuwel Haberfeld",
+    "before": null,
+    "after": {
+      "start": "2025-09-26",
+      "end": "2026-08-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "9d0a418446b6ee62e8",
+    "museum_id": "li",
+    "title": "Das Glück des Sehens. Josef Segers Briefmarkenkunst",
+    "before": null,
+    "after": {
+      "start": "2025-10-30",
+      "end": "2026-04-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "1cdfafe42468fe04e6",
+    "museum_id": "li",
+    "title": "Mutter, Fürbitterin, Heilige. Guido Fegers Marien-Sammlung",
+    "before": null,
+    "after": {
+      "start": "2025-11-23",
+      "end": "2026-01-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "e996a4eacaaa2688f5",
+    "museum_id": "li",
+    "title": "Nah am Krieg. Liechtenstein 1939 bis 1945",
+    "before": null,
+    "after": {
+      "start": "2025-05-09",
+      "end": "2026-01-11",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "174f38cb8f9d4608e7",
+    "museum_id": "li",
+    "title": "Eines Fürsten würdig. Der Mars von Giambologna",
+    "before": null,
+    "after": {
+      "start": "2025-09-17",
+      "end": "2025-11-16",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "de1946ab8b370adacf",
+    "museum_id": "li",
+    "title": "80 JAHRE IM DIENST DER MENSCHLICHKEIT Briefmarken zum Liechtensteinischen Roten Kreuz",
+    "before": null,
+    "after": {
+      "start": "2025-04-03",
+      "end": "2025-10-19",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:12:49+00:00",
+    "type": "new",
+    "event_id": "37b3e0bc616d4e6b42",
+    "museum_id": "li",
+    "title": "Fledermäuse in Liechtenstein",
+    "before": null,
+    "after": {
+      "start": "2025-02-06",
+      "end": "2025-08-17",
+      "cancelled": false
+    }
+  }
+]

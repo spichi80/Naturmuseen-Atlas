@@ -214,6 +214,110 @@
   ],
   "events": [
     {
+      "id": "37b3e0bc616d4e6b42",
+      "museum_id": "li",
+      "title": "Fledermäuse in Liechtenstein",
+      "start": "2025-02-06",
+      "end": "2025-08-17",
+      "url": "https://www.landesmuseum.li/en/exhibitions/fledermäuse-in-liechtenstein",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "de1946ab8b370adacf",
+      "museum_id": "li",
+      "title": "80 JAHRE IM DIENST DER MENSCHLICHKEIT Briefmarken zum Liechtensteinischen Roten Kreuz",
+      "start": "2025-04-03",
+      "end": "2025-10-19",
+      "url": "https://www.landesmuseum.li/en/exhibitions/80-jahre-im-dienst-der-menschlichkeit-briefmarken-zum-liechtensteinischen-roten-kreuz",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "e996a4eacaaa2688f5",
+      "museum_id": "li",
+      "title": "Nah am Krieg. Liechtenstein 1939 bis 1945",
+      "start": "2025-05-09",
+      "end": "2026-01-11",
+      "url": "https://www.landesmuseum.li/en/exhibitions/nah-am-krieg-liechtenstein-1939-bis-1945",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "174f38cb8f9d4608e7",
+      "museum_id": "li",
+      "title": "Eines Fürsten würdig. Der Mars von Giambologna",
+      "start": "2025-09-17",
+      "end": "2025-11-16",
+      "url": "https://www.landesmuseum.li/en/exhibitions/eines-fürsten-würdig-der-mars-von-giambologna",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "6c6d8b8c8b759241a7",
+      "museum_id": "li",
+      "title": "Naturjuwel Haberfeld",
+      "start": "2025-09-26",
+      "end": "2026-08-23",
+      "url": "https://www.landesmuseum.li/en/exhibitions/naturjuwel-haberfeld",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "9d0a418446b6ee62e8",
+      "museum_id": "li",
+      "title": "Das Glück des Sehens. Josef Segers Briefmarkenkunst",
+      "start": "2025-10-30",
+      "end": "2026-04-06",
+      "url": "https://www.landesmuseum.li/en/exhibitions/das-glueck-des-sehens-josef-segers-briefmarkenkunst-xbkz8q4",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "1cdfafe42468fe04e6",
+      "museum_id": "li",
+      "title": "Mutter, Fürbitterin, Heilige. Guido Fegers Marien-Sammlung",
+      "start": "2025-11-23",
+      "end": "2026-01-18",
+      "url": "https://www.landesmuseum.li/en/exhibitions/mutter-fuerbitterin-heilige-guido-fegers-marien-sammlung-qvdlkwp",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "5252430bd66a9ab8d2",
+      "museum_id": "li",
+      "title": "Lichtblicke im LandesMuseum",
+      "start": "2025-12-01",
+      "end": "2026-01-06",
+      "url": "https://www.landesmuseum.li/en/exhibitions/lichtblicke-im-landesmuseum-m6jdq3g",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
       "id": "123867378ec5745892",
       "museum_id": "tg",
       "title": "Es tökterlet e bitzli – Die Drogensammlung von Paul Schaad",
@@ -251,6 +355,45 @@
       "source": "Version 1.0",
       "verified_at": null,
       "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
+    },
+    {
+      "id": "6319cda86923581ed9",
+      "museum_id": "li",
+      "title": "The Economy of Liechtenstein",
+      "start": "2026-03-26",
+      "end": "2027-02-28",
+      "url": "https://www.landesmuseum.li/en/exhibitions/wirtschaft-liechtenstein",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "00e10eb35c5704aa22",
+      "museum_id": "li",
+      "title": "“My dearest love!” – Love Letters Through the Ages",
+      "start": "2026-04-16",
+      "end": "2026-10-18",
+      "url": "https://www.landesmuseum.li/en/exhibitions/du-mein-liebster-schatz-liebesbriefe-im-wandel-der-zeit",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "223c73142372e5adaf",
+      "museum_id": "li",
+      "title": "WHAT WAS IMPORTANT TODAY. A Picture Chronicle by Ursula Wolf",
+      "start": "2026-05-07",
+      "end": "2026-11-01",
+      "url": "https://www.landesmuseum.li/en/exhibitions/was-heute-wichtig-war",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
     },
     {
       "id": "c2ee34991c34c7aa9b",
@@ -292,16 +435,42 @@
       "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
     },
     {
+      "id": "e47672b031f1ecf887",
+      "museum_id": "li",
+      "title": "Die Luchsin HEIA",
+      "start": "2026-09-03",
+      "end": "2027-08-22",
+      "url": "https://www.landesmuseum.li/en/exhibitions/die-luchsin-heia",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "8ab3dc5333f2b5ad12",
+      "museum_id": "li",
+      "title": "ECHO - A Museum Project with People from the hpz (Special Education Centre of the Principality of Liechtenstein)",
+      "start": "2026-10-01",
+      "end": "2027-02-14",
+      "url": "https://www.landesmuseum.li/en/exhibitions/echo-ein-inklusives-museumsprojekt-mit-menschen-vom-hpz",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
       "id": "6a6c27e36db83be2ee",
       "museum_id": "sg",
       "title": "Der Fuchs – Meister der Anpassung",
-      "type": "Ausstellung",
       "start": "2026-10-03",
       "end": "2027-02-28",
       "url": "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
-      "source": "Redaktionelle Recherche",
-      "verified_at": "2026-12-25",
-      "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+      "type": "Ausstellung",
+      "source": "Offizielle Ausstellungsliste (Datumsbereich)",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft"
     },
     {
       "id": "9191be0cf42cabe690",
@@ -369,6 +538,19 @@
       "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
     },
     {
+      "id": "1db744a65244f8eaa2",
+      "museum_id": "li",
+      "title": "“Nothing Happens Without Love” Silvia Ruppen’s Stamp Art",
+      "start": "2026-10-29",
+      "end": "2027-04-25",
+      "url": "https://www.landesmuseum.li/en/exhibitions/ohne-liebe-geht-es-nicht-silvia-ruppens-briefmarkenkunst",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
       "id": "56e8a525e2f6eef446",
       "museum_id": "lu",
       "title": "Stadt, Land, Fluss – unsere Lebensräume",
@@ -408,6 +590,19 @@
       "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
     },
     {
+      "id": "ec9c81780b7eb298b9",
+      "museum_id": "li",
+      "title": "Typical Christmas! Christmas Traditions in Liechtenstein",
+      "start": "2026-11-22",
+      "end": "2027-01-17",
+      "url": "https://www.landesmuseum.li/en/exhibitions/typisch-weihnachten-weihnachtsbräuche-in-liechtenstein",
+      "type": "Ausstellung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
       "id": "bd8414ec1eb5828754",
       "museum_id": "tg",
       "title": "tick tack – der Countdown des Lebens (Eröffnung)",
@@ -444,6 +639,32 @@
       "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
     },
     {
+      "id": "c37c08723a7c4121ad",
+      "museum_id": "wi",
+      "title": "Hühner - unterschätztes Federvieh",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "url": "https://natur.winterthur.ch/veranstaltung/huehner-unterschaetztes-federvieh",
+      "type": "Veranstaltung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
+      "id": "a6d4dec317b0999cdd",
+      "museum_id": "wi",
+      "title": "Verstehe die Hühner",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "url": "https://natur.winterthur.ch/veranstaltung/verstehe-die-huehner",
+      "type": "Veranstaltung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
+    },
+    {
       "id": "66f8089c849ca0f8cd",
       "museum_id": "tg",
       "title": "Wie alt werden Tiere?",
@@ -454,6 +675,19 @@
       "source": "Redaktionelle Recherche",
       "verified_at": "2026-12-25",
       "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+    },
+    {
+      "id": "2dd7d9fc1284149529",
+      "museum_id": "wi",
+      "title": "Offenes Zeichnen im Naturmuseum",
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "url": "https://natur.winterthur.ch/veranstaltung/offenes-zeichnen-im-naturmuseum",
+      "type": "Veranstaltung",
+      "source": "JSON-LD",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft",
+      "cancelled": false
     },
     {
       "id": "5119e64b55d9f49d1a",
@@ -471,13 +705,13 @@
       "id": "2ebea6e0964a62dd68",
       "museum_id": "sg",
       "title": "Allerlei rund ums Ei",
-      "type": "Ausstellung",
       "start": "2027-03-16",
       "end": "2027-05-02",
       "url": "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
-      "source": "Redaktionelle Recherche",
-      "verified_at": "2026-12-25",
-      "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+      "type": "Ausstellung",
+      "source": "Offizielle Ausstellungsliste (Datumsbereich)",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft"
     },
     {
       "id": "a05a89a9c52b2364bf",
@@ -507,13 +741,13 @@
       "id": "f33752e76c86881346",
       "museum_id": "sg",
       "title": "Dinosaurier unter uns",
-      "type": "Ausstellung",
       "start": "2027-05-22",
       "end": "2028-02-27",
       "url": "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
-      "source": "Redaktionelle Recherche",
-      "verified_at": "2026-12-25",
-      "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+      "type": "Ausstellung",
+      "source": "Offizielle Ausstellungsliste (Datumsbereich)",
+      "verified_at": "2026-12-25T10:12:49+00:00",
+      "verification": "Automatisch aus offizieller Quelle erkannt; nicht redaktionell geprüft"
     },
     {
       "id": "845a6d8ba24f13fc82",
@@ -577,12 +811,1089 @@
     }
   ],
   "status": {
-    "last_run": null,
-    "museums": [],
+    "last_run": "2026-12-25T10:12:49+00:00",
+    "museums": [
+      {
+        "id": "zh",
+        "name": "Naturhistorisches Museum UZH",
+        "url": "https://www.nmz.uzh.ch/de/agenda.html",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": null,
+        "status": "error",
+        "found": 0,
+        "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
+        "sources": [
+          {
+            "url": "https://www.nmz.uzh.ch/de/agenda.html",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          }
+        ]
+      },
+      {
+        "id": "wi",
+        "name": "Naturmuseum Winterthur",
+        "url": "https://natur.winterthur.ch/veranstaltungen",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "structured_data_found",
+        "found": 3,
+        "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
+        "sources": [
+          {
+            "url": "https://natur.winterthur.ch/veranstaltungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://natur.winterthur.ch/veranstaltung/huehner-unterschaetztes-federvieh",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 1,
+            "status": "reachable"
+          },
+          {
+            "url": "https://natur.winterthur.ch/veranstaltung/verstehe-die-huehner",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 1,
+            "status": "reachable"
+          },
+          {
+            "url": "https://natur.winterthur.ch/veranstaltung/offenes-zeichnen-im-naturmuseum",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 1,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "so",
+        "name": "Naturmuseum Solothurn",
+        "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum-so.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum-so.ch/programm/sonderausstellung/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "lu",
+        "name": "Museum Luzern",
+        "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.museumluzern.ch/was-laeuft/veranstaltungskalender",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.museumluzern.ch/angebote-und-veranstaltungen/kinder-und-familien/figurentheater-petruschka",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.museumluzern.ch/angebote-und-veranstaltungen/erwachsene-und-jugendliche/tim-tam",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "bs",
+        "name": "Naturhistorisches Museum Basel",
+        "url": "https://www.nmbs.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.nmbs.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbs.ch/de/ausstellungen/sonderausstellung.html",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbs.ch/de/events.html",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbs.ch/de/events/agenda.html",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "fr",
+        "name": "Naturhistorisches Museum Freiburg",
+        "url": "https://www.fr.ch/de/nhmf",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.fr.ch/de/nhmf",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.fr.ch/de/nhmf/die-sonderausstellungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.fr.ch/de/mhnf/evenements",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.fr.ch/de/nhmf/projektetappen-und-agenda",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "st",
+        "name": "Staatliches Museum für Naturkunde Stuttgart",
+        "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturkundemuseum-bw.de/en/exhibition/special-exhibition",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturkundemuseum-bw.de/besuch/veranstaltungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen/life-im-park",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "aa",
+        "name": "Naturama Aargau",
+        "url": "https://www.naturama.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.naturama.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturama.ch/museum/ausstellungen/sonderausstellung-die-katze-unser-wildes-haustier",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturama.ch/natur/fuer-naturinteressierte/natur-events",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.naturama.ch/agenda",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "be",
+        "name": "Naturhistorisches Museum Bern",
+        "url": "https://www.nmbe.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.nmbe.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbe.ch/en/exhibition-and-events",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbe.ch/en/programme",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.nmbe.ch/en/our-offer/your-event",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "sg",
+        "name": "Naturmuseum St. Gallen",
+        "url": "https://naturmuseumsg.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "structured_data_found",
+        "found": 3,
+        "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
+        "sources": [
+          {
+            "url": "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 3,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseumsg.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/fuehrungen/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/kinderanlaesse/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "do",
+        "name": "inatura",
+        "url": "https://www.inatura.at/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.inatura.at/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.inatura.at/veranstaltungen/angebote-fuer-paedagoginnen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.inatura.at/veranstaltungen",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.inatura.at/veranstaltungen/veranstaltungsprogramm",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "li",
+        "name": "Liechtensteinisches LandesMuseum",
+        "url": "https://www.landesmuseum.li/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "structured_data_found",
+        "found": 15,
+        "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
+        "sources": [
+          {
+            "url": "https://www.landesmuseum.li/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.landesmuseum.li/en/exhibitions/current-exhibitions",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 6,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.landesmuseum.li/en/exhibitions/future-exhibitions",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.landesmuseum.li/en/exhibitions/past-exhibitions",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 10,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "gr",
+        "name": "Muséum d’histoire naturelle",
+        "url": "https://museum-grenoble.fr/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": null,
+        "status": "error",
+        "found": 0,
+        "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
+        "sources": [
+          {
+            "url": "https://museum-grenoble.fr/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "Weiterleitung ausserhalb der offiziellen Domain"
+          }
+        ]
+      },
+      {
+        "id": "ly",
+        "name": "Musée des Confluences",
+        "url": "https://www.museedesconfluences.fr/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig; 1 Quellenfehler",
+        "sources": [
+          {
+            "url": "https://www.museedesconfluences.fr/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://museedesconfluences.fr/fr/expositions/parcours-permanent",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://museedesconfluences.fr/fr/agenda?f%5B0%5D=public%3A171&f%5B1%5D=public%3A179",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "HTTP Error 403: Forbidden"
+          }
+        ]
+      },
+      {
+        "id": "tr",
+        "name": "MUSE – Museo delle Scienze",
+        "url": "https://www.muse.it/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.muse.it/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.muse.it/eventi/ioai-dialogo-tra-intelligenze-2026/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.muse.it/eventi/parlamento-della-biodiversita-2026/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.muse.it/eventi/water-flow-acqua-arte-scienza-umanita-2026/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "mi",
+        "name": "Museo Civico di Storia Naturale",
+        "url": "https://museodistorianaturalemilano.it/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": null,
+        "status": "error",
+        "found": 0,
+        "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
+        "sources": [
+          {
+            "url": "https://museodistorianaturalemilano.it/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "HTTP Error 403: Forbidden"
+          }
+        ]
+      },
+      {
+        "id": "aa2",
+        "name": "Sauriermuseum Aathal",
+        "url": "https://sauriermuseum.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://sauriermuseum.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://sauriermuseum.ch/inhalt/angebote/events",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "ch",
+        "name": "Bündner Naturmuseum",
+        "url": "https://naturmuseum.gr.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://naturmuseum.gr.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/Seiten/Alle-Angebote.aspx",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/fuehrungen/Seiten/start.aspx",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/vortraege/Seiten/AlleVortraege.aspx",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "tg",
+        "name": "Naturmuseum Thurgau",
+        "url": "https://naturmuseum.tg.ch/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": null,
+        "status": "error",
+        "found": 0,
+        "note": "Keine Quelle erfolgreich erreicht; 5 Quellenfehler",
+        "sources": [
+          {
+            "url": "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung.html/15569",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://naturmuseum.tg.ch/de/ausstellungen/kabinettausstellung.html/15571",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://naturmuseum.tg.ch/de/angebote/veranstaltungen.html/15551",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung/vorschau.html/18117",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://naturmuseum.tg.ch/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "error",
+            "note": "<urlopen error timed out>"
+          }
+        ]
+      },
+      {
+        "id": "ka",
+        "name": "Naturkundemuseum Karlsruhe",
+        "url": "https://www.smnk.de/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.smnk.de/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.smnk.de/ausstellungen/sonderausstellungen/kommende-ausstellungen/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.smnk.de/information/veranstaltungskalender/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.smnk.de/ausstellungen/sonderausstellungen/rueckblick/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "fb",
+        "name": "Museum Natur und Mensch",
+        "url": "https://museen.freiburg.de/museen/mnm",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://museen.freiburg.de/museen/mnm",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://museen.freiburg.de/museen/mnm/sonderausstellungen-mnm",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "co",
+        "name": "Musée d’histoire naturelle",
+        "url": "https://www.museumcolmar.org/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.museumcolmar.org/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.museumcolmar.org/expositions-cours",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.museumcolmar.org/expositions-a-louer",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "to",
+        "name": "Museo Regionale di Scienze Naturali",
+        "url": "https://mrsntorino.it/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://mrsntorino.it/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://mrsntorino.it/it/eventi/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://mrsntorino.it/it/eventi/visita-guidata-26-dicembre-2026/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://mrsntorino.it/it/eventi/visita-guidata-27-dicembre-2026/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "frick",
+        "name": "Sauriermuseum Frick",
+        "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/aktuell/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/briefmarken-2017/",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      },
+      {
+        "id": "jur",
+        "name": "JURASSICA Museum",
+        "url": "https://www.porrentruy.ch/museesetgaleries/66922",
+        "checked_at": "2026-12-25T10:12:49+00:00",
+        "last_success": "2026-12-25T10:12:49+00:00",
+        "status": "page_reachable_no_structured_events",
+        "found": 0,
+        "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+        "sources": [
+          {
+            "url": "https://www.porrentruy.ch/museesetgaleries/66922",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.porrentruy.ch/agenda",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.porrentruy.ch/programmeetbilandelegislature",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          },
+          {
+            "url": "https://www.porrentruy.ch/_rtr/agenda",
+            "checked_at": "2026-12-25T10:12:49+00:00",
+            "found": 0,
+            "status": "reachable"
+          }
+        ]
+      }
+    ],
     "summary": {
       "registered": 25,
-      "checked": 0
+      "checked": 25,
+      "structured": 3,
+      "needs_review": 18,
+      "errors": 4,
+      "events": 47
     }
   },
-  "changes": []
+  "changes": [
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "c37c08723a7c4121ad",
+      "museum_id": "wi",
+      "title": "Hühner - unterschätztes Federvieh",
+      "before": null,
+      "after": {
+        "start": "2027-01-12",
+        "end": "2027-01-12",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "a6d4dec317b0999cdd",
+      "museum_id": "wi",
+      "title": "Verstehe die Hühner",
+      "before": null,
+      "after": {
+        "start": "2027-01-20",
+        "end": "2027-01-20",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "2dd7d9fc1284149529",
+      "museum_id": "wi",
+      "title": "Offenes Zeichnen im Naturmuseum",
+      "before": null,
+      "after": {
+        "start": "2027-02-02",
+        "end": "2027-02-02",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "5252430bd66a9ab8d2",
+      "museum_id": "li",
+      "title": "Lichtblicke im LandesMuseum",
+      "before": null,
+      "after": {
+        "start": "2025-12-01",
+        "end": "2026-01-06",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "ec9c81780b7eb298b9",
+      "museum_id": "li",
+      "title": "Typical Christmas! Christmas Traditions in Liechtenstein",
+      "before": null,
+      "after": {
+        "start": "2026-11-22",
+        "end": "2027-01-17",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "8ab3dc5333f2b5ad12",
+      "museum_id": "li",
+      "title": "ECHO - A Museum Project with People from the hpz (Special Education Centre of the Principality of Liechtenstein)",
+      "before": null,
+      "after": {
+        "start": "2026-10-01",
+        "end": "2027-02-14",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "6319cda86923581ed9",
+      "museum_id": "li",
+      "title": "The Economy of Liechtenstein",
+      "before": null,
+      "after": {
+        "start": "2026-03-26",
+        "end": "2027-02-28",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "1db744a65244f8eaa2",
+      "museum_id": "li",
+      "title": "“Nothing Happens Without Love” Silvia Ruppen’s Stamp Art",
+      "before": null,
+      "after": {
+        "start": "2026-10-29",
+        "end": "2027-04-25",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "e47672b031f1ecf887",
+      "museum_id": "li",
+      "title": "Die Luchsin HEIA",
+      "before": null,
+      "after": {
+        "start": "2026-09-03",
+        "end": "2027-08-22",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "223c73142372e5adaf",
+      "museum_id": "li",
+      "title": "WHAT WAS IMPORTANT TODAY. A Picture Chronicle by Ursula Wolf",
+      "before": null,
+      "after": {
+        "start": "2026-05-07",
+        "end": "2026-11-01",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "00e10eb35c5704aa22",
+      "museum_id": "li",
+      "title": "“My dearest love!” – Love Letters Through the Ages",
+      "before": null,
+      "after": {
+        "start": "2026-04-16",
+        "end": "2026-10-18",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "6c6d8b8c8b759241a7",
+      "museum_id": "li",
+      "title": "Naturjuwel Haberfeld",
+      "before": null,
+      "after": {
+        "start": "2025-09-26",
+        "end": "2026-08-23",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "9d0a418446b6ee62e8",
+      "museum_id": "li",
+      "title": "Das Glück des Sehens. Josef Segers Briefmarkenkunst",
+      "before": null,
+      "after": {
+        "start": "2025-10-30",
+        "end": "2026-04-06",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "1cdfafe42468fe04e6",
+      "museum_id": "li",
+      "title": "Mutter, Fürbitterin, Heilige. Guido Fegers Marien-Sammlung",
+      "before": null,
+      "after": {
+        "start": "2025-11-23",
+        "end": "2026-01-18",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "e996a4eacaaa2688f5",
+      "museum_id": "li",
+      "title": "Nah am Krieg. Liechtenstein 1939 bis 1945",
+      "before": null,
+      "after": {
+        "start": "2025-05-09",
+        "end": "2026-01-11",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "174f38cb8f9d4608e7",
+      "museum_id": "li",
+      "title": "Eines Fürsten würdig. Der Mars von Giambologna",
+      "before": null,
+      "after": {
+        "start": "2025-09-17",
+        "end": "2025-11-16",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "de1946ab8b370adacf",
+      "museum_id": "li",
+      "title": "80 JAHRE IM DIENST DER MENSCHLICHKEIT Briefmarken zum Liechtensteinischen Roten Kreuz",
+      "before": null,
+      "after": {
+        "start": "2025-04-03",
+        "end": "2025-10-19",
+        "cancelled": false
+      }
+    },
+    {
+      "at": "2026-12-25T10:12:49+00:00",
+      "type": "new",
+      "event_id": "37b3e0bc616d4e6b42",
+      "museum_id": "li",
+      "title": "Fledermäuse in Liechtenstein",
+      "before": null,
+      "after": {
+        "start": "2025-02-06",
+        "end": "2025-08-17",
+        "cancelled": false
+      }
+    }
+  ]
 }
