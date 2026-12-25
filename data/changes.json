@@ -309,5 +309,1378 @@
       "start": "2026-10-17",
       "end": "2027-02-07"
     }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. - Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "b9fd62cfb349b326ab",
+    "museum_id": "mule",
+    "title": "Stifterversammlung 2027 in Visp",
+    "before": null,
+    "after": {
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4e4670288b6e287f5d",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "cb3816f647baad1cd2",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "99bdc2f107d47a9a33",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "7f2f2b94d18a969496",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "36f557cdd581d3215e",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "a808fe58f351fbeb5a",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "29e10765a38552be26",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "e1898a1aa5b52c019a",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "9900c5979648b17f2e",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "cc78fdc3d4026ca241",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "f20563ace8e3c41482",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "5d12b5b15f80a43d01",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "c48083291edda82821",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "ffb1f0c80682cfc33b",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "5d8f78909c525f446e",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "b7113d4e2eb35f3e39",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "322fa35e3997c19c58",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "cc82f9fd216bdca11f",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "002e708857595dfc16",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "bb5fdf05dadf883a17",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "8f7ddb0a66669d7ae0",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "ebec3bbbb098678ff1",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "ece9d8b7ce286a4efa",
+    "museum_id": "al-maglio",
+    "title": "Natale allo Zoo",
+    "before": null,
+    "after": {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "551399c9e1ecb3c54b",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "a0149b05e471ba8cf5",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "c28ec3b7bbc6b61992",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "60ecf18e210d835cde",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "1b781655311b5a1bd0",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "6c999fba8428849dcb",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "97af8595d482bacb8d",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "20a75fb7836617abf8",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "35bf0c22d9580b03e3",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "9cd336455f49a9b2f4",
+    "museum_id": "al-maglio",
+    "title": "Natale allo Zoo",
+    "before": null,
+    "after": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "093f25e050a9bef37f",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "f6f34e5c481906083f",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "78df20e26a18294b66",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "71d6fbb38f06639073",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "5dbfc4b165932a6b0a",
+    "museum_id": "al-maglio",
+    "title": "Natale allo Zoo",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4e801557baf7968c36",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "68b8a72d6ed61e1086",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "78ee08037ae2d77684",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "7b74f4465a489946b1",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "cde4f5f7133e5fe62f",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "f9cd3551c78ded3e21",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "01a8ff2171ae146685",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "a85c4a5479cac7cb12",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "a21ecbf7ac66547e92",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "9a5b33f3612e028d52",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "086c32d88378506a1b",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "67a587b56162779930",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "77e231da5716d968f1",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4dc97c887da1753fd5",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "c8b2c474534cdef2b6",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "2225e26e1a32dc96d1",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "cd5337ed820bd859d3",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "8da2fbcaa84db389dd",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "56da212b6611a2a146",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "e07e0bb0650669960c",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "7db15cba3611b89d33",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "dd02a2c1921a336f12",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "68b6309396d3f94360",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "1741d137534140b90c",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "6d8d0cca833474dec5",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "ef02a2839fe6d44d31",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "b5f6f4b1ae5e36e1a0",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "59172a318f7cf911a3",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "13912b4b191c3f297d",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "542f6cf8d3fc14e868",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "25a8cffbb39cbe2cc2",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4840dfde51beef237b",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "9d94d3945e0e57b6f9",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "a9aad6f9138f31a1e4",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "819e5e19ec7dbd3a4b",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "605a5ebdb9efe718f1",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "ce6af7a714f9f78fe0",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "7408d06b8f52eef177",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "95f0550a24c02b8bea",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "55c71b5cd92b62828f",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "0f7d757f5ef073d1c3",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4549ae649854185e5d",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "f256c3dffb477a1098",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4ed38f1e8d4928011f",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "5a1a0dc36bb2d573e8",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "40fdd584aa772b4e3d",
+    "museum_id": "al-maglio",
+    "title": "Zoo Camp",
+    "before": null,
+    "after": {
+      "start": "2026-12-28",
+      "end": "2027-01-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "13eb8e7b5fe7851aa7",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "e04ca211fc4a399cbe",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "1313e58eee09bd5ff6",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "99e947131f28c2165f",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4343b5ecd9090b5bd4",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "492460e890e04d1cb6",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "c5f37ccac1495abd03",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "c139d54ef74eb79241",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "024f6d59ec776a0272",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "31ada5830174d7d4e4",
+    "museum_id": "bird-pfaeffikon",
+    "title": "Spurensuche im Winter",
+    "before": null,
+    "after": {
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "fd13a3d1c101399d1d",
+    "museum_id": "bird-pfaeffikon",
+    "title": "Flusskrebse – die heimlichen Bewohner unserer Gewässer",
+    "before": null,
+    "after": {
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "74db24eeef52450d0b",
+    "museum_id": "bird-pfaeffikon",
+    "title": "Naturwunder Vogelfedern",
+    "before": null,
+    "after": {
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "b557962de88db7b329",
+    "museum_id": "champ-pittet",
+    "title": "Ausstellung - Wer lebt hier ?",
+    "before": null,
+    "after": {
+      "start": "2027-03-20",
+      "end": "2027-10-31",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "9b3b8c1e4865d0f980",
+    "museum_id": "thurauen",
+    "title": "Lehrpersonen-Weiterbildung: Biber",
+    "before": null,
+    "after": {
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "21acf52abd05e8be28",
+    "museum_id": "thurauen",
+    "title": "Besuch der Greifvogelstation: Schwerpunktthema Bartgeier",
+    "before": null,
+    "after": {
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "4162e19f4dcc1e9c8a",
+    "museum_id": "thurauen",
+    "title": "Grundkurs Vogelkunde",
+    "before": null,
+    "after": {
+      "start": "2027-01-26",
+      "end": "2027-06-05",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "f99ab558ef5a108b23",
+    "museum_id": "thurauen",
+    "title": "Lesung mit Barbara Geiser: «Nachmittags regnet es Bussarde",
+    "before": null,
+    "after": {
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:33:25+00:00",
+    "type": "new",
+    "event_id": "fedb9a5eb26473a117",
+    "museum_id": "thurauen",
+    "title": "Besuch der Greifvogelstation: Schwerpunktthema Frühlingsgefühle Eulen",
+    "before": null,
+    "after": {
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "cancelled": false
+    }
   }
 ]
