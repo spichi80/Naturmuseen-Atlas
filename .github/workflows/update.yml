@@ -12,6 +12,7 @@ on:
       - 'data/museums.json'
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: museum-data-update
   cancel-in-progress: false
@@ -27,13 +28,20 @@ jobs:
       - name: Parser-Tests
         run: python -m unittest discover -s tests -v
       - name: Museumsquellen prüfen
+        if: github.event_name != 'push'
         run: python scripts/update.py
       - name: Änderungen sichern
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/events.json data/status.json data/changes.json data/snapshot.json
           if ! git diff --cached --quiet; then
             git commit -m "Automatische Museumsprüfung"
+            git pull --rebase origin main
             git push
           fi
+      - name: GitHub Pages neu veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

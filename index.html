@@ -23,13 +23,22 @@ let data={museums:[],events:[],status:{museums:[],summary:{}},changes:[]},tab='c
 try{const v=JSON.parse(localStorage.getItem('naturatlas-v1'));if(v&&Array.isArray(v.events)&&Array.isArray(v.museums)){old=v;$('localBackup').hidden=false}}catch{}
 function valid(d){return d&&Array.isArray(d.museums)&&Array.isArray(d.events)&&d.status&&Array.isArray(d.changes)}
 async function read(url){const res=await fetch(url+(url.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);const d=await res.json();if(!valid(d))throw Error('Ungültige Daten');return d}
+async function apiSnapshot(){
+ const res=await fetch('https://api.github.com/repos/spichi80/Naturmuseen-Atlas/contents/data/snapshot.json?ref=main',{cache:'no-store'});
+ if(!res.ok)throw Error('GitHub API HTTP '+res.status);
+ const file=await res.json();
+ const raw=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));
+ const d=JSON.parse(new TextDecoder().decode(raw));if(!valid(d))throw Error('Ungültige API-Daten');return d
+}
 async function refresh(){
  $('refresh').disabled=true; $('online').textContent='Daten werden geladen …';
  try{
   // GitHub Actions commits with GITHUB_TOKEN do not trigger branch-based Pages deployments.
   // Read the central snapshot directly from the public repository first.
-  try{data=await read('https://raw.githubusercontent.com/spichi80/Naturmuseen-Atlas/main/data/snapshot.json');$('online').textContent='Zentrale Daten · letzter Prüflauf: '+fmtTime(data.status.last_run)}
-  catch{data=await read('./data/snapshot.json');$('online').textContent='Lokaler Website-Datenstand (Live-Abruf nicht verfügbar) · letzter Prüflauf: '+fmtTime(data.status.last_run)}
+  let provider='GitHub-Repository';
+  try{data=await read('https://raw.githubusercontent.com/spichi80/Naturmuseen-Atlas/main/data/snapshot.json')}
+  catch{try{data=await apiSnapshot()}catch{data=await read('./data/snapshot.json');provider='Veröffentlichter GitHub-Pages-Datenstand'}}
+  $('online').textContent=provider+' · letzter Prüflauf: '+fmtTime(data.status.last_run);
   const s=data.status.summary||{};
   $('metrics').innerHTML=[['Museen',data.museums.length],['Geprüft',s.checked||0],['Termine erkannt',s.structured||0],['Manuell prüfen',s.needs_review||0],['Abruffehler',s.errors||0]].map(([k,n])=>'<div class="metric"><b>'+esc(n)+'</b>'+esc(k)+'</div>').join('');
   $('warning').textContent=(data.status.last_run&&Date.now()-Date.parse(data.status.last_run)>48*3600*1000?'Letzter Lauf ist älter als 48 Stunden. GitHub Actions prüfen. ':'')+'Startregister, nicht vollständig. Ein erfolgreicher Abruf garantiert keine vollständige Terminabdeckung.';
