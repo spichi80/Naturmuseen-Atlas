@@ -1,0 +1,213 @@
+[
+  {
+    "id": "zh",
+    "name": "Naturhistorisches Museum UZH",
+    "city": "Zürich",
+    "country": "CH",
+    "url": "https://www.nmz.uzh.ch/de/agenda.html",
+    "enabled": true
+  },
+  {
+    "id": "wi",
+    "name": "Naturmuseum Winterthur",
+    "city": "Winterthur",
+    "country": "CH",
+    "url": "https://natur.winterthur.ch/veranstaltungen",
+    "enabled": true
+  },
+  {
+    "id": "so",
+    "name": "Naturmuseum Solothurn",
+    "city": "Solothurn",
+    "country": "CH",
+    "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
+    "enabled": true
+  },
+  {
+    "id": "lu",
+    "name": "Museum Luzern",
+    "city": "Luzern",
+    "country": "CH",
+    "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
+    "enabled": true
+  },
+  {
+    "id": "bs",
+    "name": "Naturhistorisches Museum Basel",
+    "city": "Basel",
+    "country": "CH",
+    "url": "https://www.nmbs.ch/",
+    "enabled": true
+  },
+  {
+    "id": "fr",
+    "name": "Naturhistorisches Museum Freiburg",
+    "city": "Fribourg",
+    "country": "CH",
+    "url": "https://www.fr.ch/de/nhmf",
+    "enabled": true
+  },
+  {
+    "id": "st",
+    "name": "Staatliches Museum für Naturkunde Stuttgart",
+    "city": "Stuttgart",
+    "country": "DE",
+    "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
+    "enabled": true
+  },
+  {
+    "id": "aa",
+    "name": "Naturama Aargau",
+    "city": "Aarau",
+    "country": "CH",
+    "url": "https://www.naturama.ch/",
+    "enabled": true
+  },
+  {
+    "id": "be",
+    "name": "Naturhistorisches Museum Bern",
+    "city": "Bern",
+    "country": "CH",
+    "url": "https://www.nmbe.ch/",
+    "enabled": true
+  },
+  {
+    "id": "sg",
+    "name": "Naturmuseum St. Gallen",
+    "city": "St. Gallen",
+    "country": "CH",
+    "url": "https://naturmuseumsg.ch/",
+    "enabled": true,
+    "sources": [
+      "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
+      "https://naturmuseumsg.ch/"
+    ]
+  },
+  {
+    "id": "do",
+    "name": "inatura",
+    "city": "Dornbirn",
+    "country": "AT",
+    "url": "https://www.inatura.at/",
+    "enabled": true
+  },
+  {
+    "id": "li",
+    "name": "Liechtensteinisches LandesMuseum",
+    "city": "Vaduz",
+    "country": "LI",
+    "url": "https://www.landesmuseum.li/",
+    "enabled": true
+  },
+  {
+    "id": "gr",
+    "name": "Muséum d’histoire naturelle",
+    "city": "Grenoble",
+    "country": "FR",
+    "url": "https://museum-grenoble.fr/",
+    "enabled": true
+  },
+  {
+    "id": "ly",
+    "name": "Musée des Confluences",
+    "city": "Lyon",
+    "country": "FR",
+    "url": "https://www.museedesconfluences.fr/",
+    "enabled": true
+  },
+  {
+    "id": "tr",
+    "name": "MUSE – Museo delle Scienze",
+    "city": "Trento",
+    "country": "IT",
+    "url": "https://www.muse.it/",
+    "enabled": true
+  },
+  {
+    "id": "mi",
+    "name": "Museo Civico di Storia Naturale",
+    "city": "Milano",
+    "country": "IT",
+    "url": "https://museodistorianaturalemilano.it/",
+    "enabled": true
+  },
+  {
+    "id": "aa2",
+    "name": "Sauriermuseum Aathal",
+    "city": "Aathal",
+    "country": "CH",
+    "url": "https://sauriermuseum.ch/",
+    "enabled": true
+  },
+  {
+    "id": "ch",
+    "name": "Bündner Naturmuseum",
+    "city": "Chur",
+    "country": "CH",
+    "url": "https://naturmuseum.gr.ch/",
+    "enabled": true
+  },
+  {
+    "id": "tg",
+    "name": "Naturmuseum Thurgau",
+    "city": "Frauenfeld",
+    "country": "CH",
+    "url": "https://naturmuseum.tg.ch/",
+    "enabled": true,
+    "sources": [
+      "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung.html/15569",
+      "https://naturmuseum.tg.ch/de/ausstellungen/kabinettausstellung.html/15571",
+      "https://naturmuseum.tg.ch/de/angebote/veranstaltungen.html/15551",
+      "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung/vorschau.html/18117"
+    ]
+  },
+  {
+    "id": "ka",
+    "name": "Naturkundemuseum Karlsruhe",
+    "city": "Karlsruhe",
+    "country": "DE",
+    "url": "https://www.smnk.de/",
+    "enabled": true
+  },
+  {
+    "id": "fb",
+    "name": "Museum Natur und Mensch",
+    "city": "Freiburg im Breisgau",
+    "country": "DE",
+    "url": "https://museen.freiburg.de/museen/mnm",
+    "enabled": true
+  },
+  {
+    "id": "co",
+    "name": "Musée d’histoire naturelle",
+    "city": "Colmar",
+    "country": "FR",
+    "url": "https://www.museumcolmar.org/",
+    "enabled": true
+  },
+  {
+    "id": "to",
+    "name": "Museo Regionale di Scienze Naturali",
+    "city": "Torino",
+    "country": "IT",
+    "url": "https://mrsntorino.it/",
+    "enabled": true
+  },
+  {
+    "id": "frick",
+    "name": "Sauriermuseum Frick",
+    "city": "Frick",
+    "country": "CH",
+    "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
+    "enabled": true
+  },
+  {
+    "id": "jur",
+    "name": "JURASSICA Museum",
+    "city": "Porrentruy",
+    "country": "CH",
+    "url": "https://www.porrentruy.ch/museesetgaleries/66922",
+    "enabled": true,
+    "note": "Museum vorübergehend geschlossen; Wiedereröffnung 2027 vorgesehen (Gemeindewebsite, Recherche 25.12.2026)."
+  }
+]
