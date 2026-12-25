@@ -117,6 +117,19 @@
     "secondary_url": "https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/es-toekterlet-e-bitzli-die-drogensammlung-von-paul-schaad-6503.html"
   },
   {
+    "id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "start": "2026-03-21",
+    "end": "2027-02-07",
+    "url": "https://www.museum-urnaesch.ch/aktuelles/sonderausstellung/wild-wald-wir-wildtiere-und-jagd-erleben",
+    "type": "Ausstellung",
+    "topic": "Jagd & Fischerei",
+    "source": "Offizielle Betreiberwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Datum auf offizieller Betreiberwebsite geprüft"
+  },
+  {
     "id": "15364081aaab7618fb",
     "museum_id": "wi",
     "title": "Krabbler – unheimlich faszinierend",
@@ -208,6 +221,19 @@
     "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
   },
   {
+    "id": "ab6f20a63fa7c31ac4",
+    "museum_id": "bg-zh",
+    "title": "Pflanzen als Medizin – Vielfalt in der Schweiz",
+    "start": "2026-06-04",
+    "end": "2026-10-11",
+    "url": "https://www.bg.uzh.ch/de/aktuell/Ausstellungen.html",
+    "type": "Ausstellung",
+    "topic": "Botanische Ausstellungen",
+    "source": "Offizielle Betreiberwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Datum auf offizieller Betreiberwebsite geprüft"
+  },
+  {
     "id": "dc0f1a767d49835f90",
     "museum_id": "lu",
     "title": "Unsichtbar? Tiere im Verborgenen",
@@ -283,6 +309,19 @@
     "source": "Version 1.0",
     "verified_at": null,
     "verification": "Übernommen aus Version 1.0; Datum noch nicht neu geprüft"
+  },
+  {
+    "id": "74b359e09b56c5da17",
+    "museum_id": "zpk-botanik",
+    "title": "Roberto Burle Marx. Modernismo tropical",
+    "start": "2026-10-17",
+    "end": "2027-02-07",
+    "url": "https://www.zpk.org/de/ausstellung/roberto-burle-marx",
+    "type": "Ausstellung",
+    "topic": "Botanische Ausstellungen",
+    "source": "Offizielle Partnerwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Laufzeit und Ausstellungsort auf offizieller BOGA-Website geprüft"
   },
   {
     "id": "a9b48309ba827a7a38",
@@ -389,6 +428,19 @@
     "cancelled": false
   },
   {
+    "id": "bc955ca0d3b1c6d352",
+    "museum_id": "bg-zh",
+    "title": "Durian, Rambutan & Co: Früchte aus Borneo",
+    "start": "2026-12-08",
+    "end": "2027-02-28",
+    "url": "https://www.bg.uzh.ch/de/aktuell/Ausstellungen.html",
+    "type": "Ausstellung",
+    "topic": "Botanische Ausstellungen",
+    "source": "Offizielle Betreiberwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Datum auf offizieller Betreiberwebsite geprüft"
+  },
+  {
     "id": "bd8414ec1eb5828754",
     "museum_id": "tg",
     "title": "tick tack – der Countdown des Lebens (Eröffnung)",
@@ -423,6 +475,19 @@
     "source": "Redaktionelle Recherche",
     "verified_at": "2026-12-25",
     "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+  },
+  {
+    "id": "ebb77b91f2fb0f2f21",
+    "museum_id": "bg-bern",
+    "title": "Führung: Die Pflanzenwelt von Roberto Burle Marx",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "url": "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
+    "type": "Veranstaltung",
+    "topic": "Botanische Ausstellungen",
+    "source": "Offizielle Betreiberwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Datum auf offizieller Betreiberwebsite geprüft"
   },
   {
     "id": "c37c08723a7c4121ad",
@@ -461,6 +526,19 @@
     "source": "Redaktionelle Recherche",
     "verified_at": "2026-12-25",
     "verification": "Offizieller Quelleneintrag recherchiert am 25.12.2026; "
+  },
+  {
+    "id": "83ac7879dce9c45c48",
+    "museum_id": "bg-bern",
+    "title": "Führung: Die Pflanzenwelt von Roberto Burle Marx",
+    "start": "2027-02-02",
+    "end": "2027-02-02",
+    "url": "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
+    "type": "Veranstaltung",
+    "topic": "Botanische Ausstellungen",
+    "source": "Offizielle Betreiberwebsite – manuell geprüft",
+    "verified_at": "2026-12-25T10:30:00+00:00",
+    "verification": "Datum auf offizieller Betreiberwebsite geprüft"
   },
   {
     "id": "2dd7d9fc1284149529",

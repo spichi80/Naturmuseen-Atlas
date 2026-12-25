@@ -232,5 +232,82 @@
       "end": "2025-08-17",
       "cancelled": false
     }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "before": null,
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "bc955ca0d3b1c6d352",
+    "museum_id": "bg-zh",
+    "title": "Durian, Rambutan & Co: Früchte aus Borneo",
+    "before": null,
+    "after": {
+      "start": "2026-12-08",
+      "end": "2027-02-28",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "ab6f20a63fa7c31ac4",
+    "museum_id": "bg-zh",
+    "title": "Pflanzen als Medizin – Vielfalt in der Schweiz",
+    "before": null,
+    "after": {
+      "start": "2026-06-04",
+      "end": "2026-10-11",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "ebb77b91f2fb0f2f21",
+    "museum_id": "bg-bern",
+    "title": "Führung: Die Pflanzenwelt von Roberto Burle Marx",
+    "before": null,
+    "after": {
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "83ac7879dce9c45c48",
+    "museum_id": "bg-bern",
+    "title": "Führung: Die Pflanzenwelt von Roberto Burle Marx",
+    "before": null,
+    "after": {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-25T10:30:00+00:00",
+    "type": "new",
+    "event_id": "74b359e09b56c5da17",
+    "museum_id": "zpk-botanik",
+    "title": "Roberto Burle Marx. Modernismo tropical",
+    "before": null,
+    "after": {
+      "start": "2026-10-17",
+      "end": "2027-02-07"
+    }
   }
 ]

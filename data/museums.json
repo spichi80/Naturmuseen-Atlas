@@ -5,7 +5,16 @@
     "city": "Zürich",
     "country": "CH",
     "url": "https://www.nmz.uzh.ch/de/agenda.html",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "ZH",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "wi",
@@ -13,7 +22,16 @@
     "city": "Winterthur",
     "country": "CH",
     "url": "https://natur.winterthur.ch/veranstaltungen",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "ZH",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "so",
@@ -21,7 +39,16 @@
     "city": "Solothurn",
     "country": "CH",
     "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "SO",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "lu",
@@ -29,7 +56,16 @@
     "city": "Luzern",
     "country": "CH",
     "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "LU",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "bs",
@@ -37,7 +73,16 @@
     "city": "Basel",
     "country": "CH",
     "url": "https://www.nmbs.ch/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "BS",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "fr",
@@ -45,7 +90,16 @@
     "city": "Fribourg",
     "country": "CH",
     "url": "https://www.fr.ch/de/nhmf",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "FR",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "st",
@@ -53,7 +107,10 @@
     "city": "Stuttgart",
     "country": "DE",
     "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "aa",
@@ -61,7 +118,16 @@
     "city": "Aarau",
     "country": "CH",
     "url": "https://www.naturama.ch/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "AG",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "be",
@@ -69,7 +135,16 @@
     "city": "Bern",
     "country": "CH",
     "url": "https://www.nmbe.ch/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "BE",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "sg",
@@ -81,7 +156,16 @@
     "sources": [
       "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
       "https://naturmuseumsg.ch/"
-    ]
+    ],
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "SG",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "do",
@@ -89,7 +173,10 @@
     "city": "Dornbirn",
     "country": "AT",
     "url": "https://www.inatura.at/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "li",
@@ -97,7 +184,10 @@
     "city": "Vaduz",
     "country": "LI",
     "url": "https://www.landesmuseum.li/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "gr",
@@ -105,7 +195,10 @@
     "city": "Grenoble",
     "country": "FR",
     "url": "https://museum-grenoble.fr/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "ly",
@@ -113,7 +206,10 @@
     "city": "Lyon",
     "country": "FR",
     "url": "https://www.museedesconfluences.fr/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "tr",
@@ -121,7 +217,10 @@
     "city": "Trento",
     "country": "IT",
     "url": "https://www.muse.it/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "mi",
@@ -129,7 +228,10 @@
     "city": "Milano",
     "country": "IT",
     "url": "https://museodistorianaturalemilano.it/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "aa2",
@@ -137,7 +239,16 @@
     "city": "Aathal",
     "country": "CH",
     "url": "https://sauriermuseum.ch/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "canton": "ZH",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "ch",
@@ -145,7 +256,16 @@
     "city": "Chur",
     "country": "CH",
     "url": "https://naturmuseum.gr.ch/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "canton": "GR",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "tg",
@@ -159,7 +279,15 @@
       "https://naturmuseum.tg.ch/de/ausstellungen/kabinettausstellung.html/15571",
       "https://naturmuseum.tg.ch/de/angebote/veranstaltungen.html/15551",
       "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung/vorschau.html/18117"
-    ]
+    ],
+    "categories": [
+      "Naturmuseum"
+    ],
+    "canton": "TG",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "ka",
@@ -167,7 +295,10 @@
     "city": "Karlsruhe",
     "country": "DE",
     "url": "https://www.smnk.de/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "fb",
@@ -175,7 +306,10 @@
     "city": "Freiburg im Breisgau",
     "country": "DE",
     "url": "https://museen.freiburg.de/museen/mnm",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "co",
@@ -183,7 +317,10 @@
     "city": "Colmar",
     "country": "FR",
     "url": "https://www.museumcolmar.org/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "to",
@@ -191,7 +328,10 @@
     "city": "Torino",
     "country": "IT",
     "url": "https://mrsntorino.it/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum"
+    ]
   },
   {
     "id": "frick",
@@ -199,7 +339,16 @@
     "city": "Frick",
     "country": "CH",
     "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
-    "enabled": true
+    "enabled": true,
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "canton": "AG",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
   },
   {
     "id": "jur",
@@ -208,6 +357,2444 @@
     "country": "CH",
     "url": "https://www.porrentruy.ch/museesetgaleries/66922",
     "enabled": true,
-    "note": "Museum vorübergehend geschlossen; Wiedereröffnung 2027 vorgesehen (Gemeindewebsite, Recherche 25.12.2026)."
+    "note": "Museum vorübergehend geschlossen; Wiedereröffnung 2027 vorgesehen (Gemeindewebsite, Recherche 25.12.2026).",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "canton": "JU",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "olten",
+    "name": "Naturmuseum Olten – Haus der Museen",
+    "city": "Olten",
+    "country": "CH",
+    "canton": "SO",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://hausdermuseen.ch/naturmuseum",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "ne",
+    "name": "Muséum d'histoire naturelle de Neuchâtel",
+    "city": "Neuchâtel",
+    "country": "CH",
+    "canton": "NE",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://museum-neuchatel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html",
+      "https://museum-neuchatel.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "ge",
+    "name": "Muséum d'histoire naturelle de Genève",
+    "city": "Genève",
+    "country": "CH",
+    "canton": "GE",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte Museumsseite noch zuzuordnen; offizielle Tourismusinformation."
+  },
+  {
+    "id": "vd",
+    "name": "Naturéum – Palais de Rumine",
+    "city": "Lausanne",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.natureum.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "vs",
+    "name": "Naturmuseum Wallis",
+    "city": "Sion",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.musee-nature-valais.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "ti",
+    "name": "Museo cantonale di storia naturale",
+    "city": "Lugano",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.ti.ch/mcsn",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "sh",
+    "name": "Museum zu Allerheiligen – Naturkunde und Museum Stemmler",
+    "city": "Schaffhausen",
+    "country": "CH",
+    "canton": "SH",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.allerheiligen.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bl",
+    "name": "Museum.BL",
+    "city": "Liestal",
+    "country": "CH",
+    "canton": "BL",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.museum.bl.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "muzoo",
+    "name": "MUZOO",
+    "city": "La Chaux-de-Fonds",
+    "country": "CH",
+    "canton": "NE",
+    "categories": [
+      "Naturmuseum",
+      "Zoo"
+    ],
+    "url": "https://www.muzoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "nationalpark",
+    "name": "Nationalparkzentrum",
+    "city": "Zernez",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Naturmuseum",
+      "Naturzentrum"
+    ],
+    "url": "https://www.nationalpark.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.nationalpark.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "alpines",
+    "name": "ALPS – Alpines Museum der Schweiz",
+    "city": "Bern",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.alps.museum/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.isil.nb.admin.ch/de/?type=museum"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "gletschergarten",
+    "name": "Gletschergarten Luzern",
+    "city": "Luzern",
+    "country": "CH",
+    "canton": "LU",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.gletschergarten.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "oberhasli",
+    "name": "Naturmuseum Oberhasli",
+    "city": "Meiringen",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.naturmuseum.org/l1/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen/naturmuseum-oberhasli-2153.html",
+      "https://www.naturmuseum.org/l1/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tiersammlung-stans",
+    "name": "Tiersammlung Kollegium St. Fidelis",
+    "city": "Stans",
+    "country": "CH",
+    "canton": "NW",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.kollegistans.ch/sammlungen/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen/tiersammlung-kollegium-st-fidelis-2334.html",
+      "https://www.kollegistans.ch/sammlungen/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "min-urner",
+    "name": "Urner Mineralien-Museum",
+    "city": "Seedorf",
+    "country": "CH",
+    "canton": "UR",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.museen-uri.ch/museen/urner-mineralienmuseum",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.museums.ch/de/museumsbesuch/museen/museen/urner-mineralien-museum-2303.html",
+      "https://www.museen-uri.ch/museen/urner-mineralienmuseum"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "cristallina",
+    "name": "Mineralienmuseum Cristallina",
+    "city": "Disentis/Mustér",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.uniun-cristallina.ch/museum/infos",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.uniun-cristallina.ch/museum/infos"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "kristall-guttannen",
+    "name": "kriSTALL",
+    "city": "Guttannen",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://kristall-guttannen.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://kristall-guttannen.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "earth-martigny",
+    "name": "Musée des sciences de la Terre",
+    "city": "Martigny",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.sciencesdelaterre.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.sciencesdelaterre.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "schmelzra",
+    "name": "Museum Schmelzra",
+    "city": "S-charl",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.schmelzra.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "w-nature",
+    "name": "World Nature Forum",
+    "city": "Naters",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien",
+      "Naturzentrum"
+    ],
+    "url": "https://wnf.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://wnf.ch/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "steinarena",
+    "name": "Arena der Steine",
+    "city": "Eschenbach",
+    "country": "CH",
+    "canton": "LU",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.myswitzerland.com/de-ch/erlebnisse/arena-der-steine/",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.myswitzerland.com/de-ch/erlebnisse/arena-der-steine/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "min-semione",
+    "name": "Collezione di minerali e fossili",
+    "city": "Semione",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.blenioviva.ch/it/offerte/museo-fossili-e-minerali",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.blenioviva.ch/it/offerte/museo-fossili-e-minerali"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "geo-hauderes",
+    "name": "Centre de géologie et glaciologie",
+    "city": "Les Haudères",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.evolene-region.ch/fr/centre-de-geologie-et-de-glaciologie-fp31945",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.evolene-region.ch/fr/centre-de-geologie-et-de-glaciologie-fp31945"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "sardona",
+    "name": "Tektonikarena Sardona",
+    "city": "Glarus / Sargans",
+    "country": "CH",
+    "canton": "GL",
+    "categories": [
+      "Geologie & Fossilien",
+      "Naturzentrum"
+    ],
+    "url": "https://www.unesco-sardona.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "beatus",
+    "name": "St. Beatus-Höhlen – Höhlenmuseum",
+    "city": "Sundlauenen",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.beatushoehlen.swiss/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "cavaglia",
+    "name": "Gletschergarten Cavaglia",
+    "city": "Cavaglia",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Geologie & Fossilien",
+      "Naturzentrum"
+    ],
+    "url": "https://www.ggc.swiss/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "herznach",
+    "name": "Bergwerkmuseum Herznach",
+    "city": "Herznach",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.bergwerkherznach.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "salvatore",
+    "name": "Museo San Salvatore",
+    "city": "Paradiso",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Naturmuseum",
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.montesansalvatore.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "sedrun",
+    "name": "Museum La Truaisch – Mineraliensammlung",
+    "city": "Sedrun",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.tujetsch.ch/de/tourismus-freizeit/museum-la-truaisch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.tujetsch.ch/de/tourismus-freizeit/museum-la-truaisch/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "braunwald",
+    "name": "Alpinmuseum Braunwald",
+    "city": "Braunwald",
+    "country": "CH",
+    "canton": "GL",
+    "categories": [
+      "Geologie & Fossilien"
+    ],
+    "url": "https://www.alpinmuseum-gl.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.alpinmuseum-gl.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "altdorf",
+    "name": "Naturkundliche Sammlung Altdorf",
+    "city": "Altdorf",
+    "country": "CH",
+    "canton": "UR",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.museen-uri.ch/museen/naturkundemuseum-kollegium",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.museen-uri.ch/museen/naturkundemuseum-kollegium"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "heiden",
+    "name": "Museum Heiden – Naturhistorische Sammlung",
+    "city": "Heiden",
+    "country": "CH",
+    "canton": "AR",
+    "categories": [
+      "Naturmuseum"
+    ],
+    "url": "https://www.heiden.ch/sehenswertes/5554",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.heiden.ch/sehenswertes/5554"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "montorge",
+    "name": "Maison de la nature de Montorge",
+    "city": "Sion",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.maisondelanature.ch/montorge",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.maisondelanature.ch/montorge"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bettmerhorn",
+    "name": "Gletscherwelt Bettmerhorn",
+    "city": "Bettmeralp",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Geologie & Fossilien",
+      "Naturzentrum"
+    ],
+    "url": "https://www.aletscharena.ch/ueber-die-region/poi/gletscherwelt-bettmerhorn",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.aletscharena.ch/ueber-die-region/poi/gletscherwelt-bettmerhorn"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "landshut",
+    "name": "Schweizer Museum für Wild und Jagd – Schloss Landshut",
+    "city": "Utzenstorf",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Naturmuseum",
+      "Jagd & Fischerei"
+    ],
+    "url": "https://www.schlosslandshut.ch/de/museum-ausstellungen/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.schlosslandshut.ch/de/museum-ausstellungen/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "urnaesch",
+    "name": "Appenzeller Brauchtumsmuseum – Wildtiere und Jagd",
+    "city": "Urnäsch",
+    "country": "CH",
+    "canton": "AR",
+    "categories": [
+      "Jagd & Fischerei"
+    ],
+    "url": "https://www.museum-urnaesch.ch/museum/sonderausstellung",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.museum-urnaesch.ch/museum/sonderausstellung"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Thematische Sonderausstellung bis 07.02.2027; danach Naturbezug neu prüfen.",
+    "restrict_discovery": true,
+    "sources": [
+      "https://www.museum-urnaesch.ch/aktuelles/sonderausstellung/wild-wald-wir-wildtiere-und-jagd-erleben"
+    ]
+  },
+  {
+    "id": "fisch-caslano",
+    "name": "Museo della pesca",
+    "city": "Caslano",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Jagd & Fischerei",
+      "Naturmuseum"
+    ],
+    "url": "https://www.museodellapesca.ch/informazioni-pratiche",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.museodellapesca.ch/informazioni-pratiche"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "fisch-zug",
+    "name": "Fischereimuseum Zug",
+    "city": "Zug",
+    "country": "CH",
+    "canton": "ZG",
+    "categories": [
+      "Jagd & Fischerei",
+      "Naturmuseum"
+    ],
+    "url": "https://www.fischereimuseumzug.ch/Home/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.fischereimuseumzug.ch/Home/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "fisch-netstal",
+    "name": "Fischereimuseum Mettlen",
+    "city": "Netstal",
+    "country": "CH",
+    "canton": "GL",
+    "categories": [
+      "Jagd & Fischerei",
+      "Naturmuseum"
+    ],
+    "url": "https://www.fischereimuseum-glarus.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.fischereimuseum-glarus.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "horse",
+    "name": "Musée du cheval",
+    "city": "La Sarraz",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Naturkundliche Ausstellung"
+    ],
+    "url": "https://www.museeducheval.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.museeducheval.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "mule",
+    "name": "Maultier-Museum Schweiz",
+    "city": "Törbel",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturkundliche Ausstellung"
+    ],
+    "url": "https://maultier-museum.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://maultier-museum.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "barryland",
+    "name": "Barryland – Bernhardiner-Museum",
+    "city": "Martigny",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturkundliche Ausstellung",
+      "Tierpark"
+    ],
+    "url": "https://www.barryland.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-arosa",
+    "name": "Alpengarten Arosa",
+    "city": "Arosa",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.alpengarten.agroscope.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-aubonne",
+    "name": "Arboretum national du Vallon de l'Aubonne",
+    "city": "Aubonne",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.arboretum.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-basel",
+    "name": "Botanischer Garten der Universität Basel",
+    "city": "Basel",
+    "country": "CH",
+    "canton": "BS",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://botgarten.unibas.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-merian",
+    "name": "Merian Gärten",
+    "city": "Basel",
+    "country": "CH",
+    "canton": "BS",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.meriangaerten.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-bern",
+    "name": "Botanischer Garten der Universität Bern",
+    "city": "Bern",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-linnaea",
+    "name": "Jardin botanique alpin La Linnaea",
+    "city": "Bourg-Saint-Pierre",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.jardin-linnaea.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-florealpe",
+    "name": "Jardin botanique alpin Flore-Alpe",
+    "city": "Champex-Lac",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.flore-alpe.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-davos",
+    "name": "Alpinum Schatzalp",
+    "city": "Davos",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.alpinum.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-erschmatt",
+    "name": "Sortengarten Erschmatt",
+    "city": "Erschmatt",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.sortengarten.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-fr",
+    "name": "Jardin botanique de l’Université de Fribourg",
+    "city": "Fribourg",
+    "country": "CH",
+    "canton": "FR",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.unifr.ch/jardin-botanique/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-ge",
+    "name": "Conservatoire et Jardin botaniques de Genève",
+    "city": "Genève",
+    "country": "CH",
+    "canton": "GE",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.jardinbotaniquegeneve.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-grueningen",
+    "name": "Botanischer Garten Grüningen",
+    "city": "Grüningen",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.botanischer-garten.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-brissago",
+    "name": "Isole di Brissago – Parco botanico",
+    "city": "Brissago",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.isoledibrissago.ti.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "papiliorama",
+    "name": "Papiliorama & Nocturama",
+    "city": "Kerzers",
+    "country": "CH",
+    "canton": "FR",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen",
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.papiliorama.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/",
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-lausanne",
+    "name": "Naturéum – Jardin botanique cantonal",
+    "city": "Lausanne",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://natureum.ch/fr/infos-pratiques/acces/jardin-botanique",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/",
+      "https://natureum.ch/fr/infos-pratiques/acces/jardin-botanique"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-meyrin",
+    "name": "Jardin botanique alpin de Meyrin",
+    "city": "Meyrin",
+    "country": "CH",
+    "canton": "GE",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.meyrin.ch/fr/jbam",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/",
+      "https://www.meyrin.ch/fr/jbam"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-ne",
+    "name": "Jardin botanique de Neuchâtel",
+    "city": "Neuchâtel",
+    "country": "CH",
+    "canton": "NE",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.jbneuchatel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-thomasia",
+    "name": "Jardin alpin La Thomasia",
+    "city": "Pont-de-Nant",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://natureum.ch/fr/decouvrir/collections/jardin-alpin",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/",
+      "https://natureum.ch/fr/decouvrir/collections/jardin-alpin"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-jurassica",
+    "name": "JURASSICA Jardin botanique",
+    "city": "Porrentruy",
+    "country": "CH",
+    "canton": "JU",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.jurassica.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-prangins",
+    "name": "Potager historique du Château de Prangins",
+    "city": "Prangins",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.chateaudeprangins.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-rambertia",
+    "name": "Jardin alpin La Rambertia",
+    "city": "Rochers-de-Naye",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.rambertia.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-schynige",
+    "name": "Alpengarten Schynige Platte",
+    "city": "Wilderswil",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.alpengarten.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-weissenstein",
+    "name": "Juragarten Weissenstein",
+    "city": "Oberdorf",
+    "country": "CH",
+    "canton": "SO",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.pro-weissenstein.ch/juragarten/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-sg",
+    "name": "Botanischer Garten St. Gallen",
+    "city": "St. Gallen",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.botanischergarten.stadt.sg.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-sttriphon",
+    "name": "Jardin botanique de Saint-Triphon",
+    "city": "Saint-Triphon",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.ollon.ch/n427/jardin-botanique-de-st-triphon.html",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-unteraegeri",
+    "name": "Alpengarten Theresiapark",
+    "city": "Unterägeri",
+    "country": "CH",
+    "canton": "ZG",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://hortusbotanicushelveticus.ch/gaerten-3/",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft.",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-gruental",
+    "name": "Gärten im Grüental – ZHAW",
+    "city": "Wädenswil",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.zhaw.ch/iunr/gaerten",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-zh",
+    "name": "Botanischer Garten der UZH",
+    "city": "Zürich",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.bg.uzh.ch/de/aktuell/Ausstellungen.html",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bg-sukkulenten",
+    "name": "Sukkulenten-Sammlung Zürich",
+    "city": "Zürich",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.stadt-zuerich.ch/sukkulenten",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "zoo-zh",
+    "name": "Zoo Zürich",
+    "city": "Zürich",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Zoo",
+      "Botanischer Garten"
+    ],
+    "url": "https://www.zoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://hortusbotanicushelveticus.ch/gaerten-3/",
+      "https://zoos.ch/mitglieder"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bg-old-zh",
+    "name": "Alter Botanischer Garten Zürich",
+    "city": "Zürich",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.bg.uzh.ch/de/besuchen/altergarten.html",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.bg.uzh.ch/",
+      "https://www.bg.uzh.ch/de/besuchen/altergarten.html"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "enea",
+    "name": "Enea Baummuseum und Arboretum",
+    "city": "Rapperswil-Jona",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Botanischer Garten",
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.enea.ch/baummuseum/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.enea.ch/baummuseum/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "aquatis",
+    "name": "AQUATIS Aquarium-Vivarium",
+    "city": "Lausanne",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Aquarium & Terrarium",
+      "Zoo"
+    ],
+    "url": "https://www.aquatis.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "zoo-basel",
+    "name": "Zoo Basel",
+    "city": "Basel",
+    "country": "CH",
+    "canton": "BS",
+    "categories": [
+      "Zoo"
+    ],
+    "url": "https://www.zoobasel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "zoo-bern",
+    "name": "Tierpark Bern – Dählhölzli und BärenPark",
+    "city": "Bern",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Zoo",
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.tierpark-bern.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "goldau",
+    "name": "Natur- und Tierpark Goldau",
+    "city": "Goldau",
+    "country": "CH",
+    "canton": "SZ",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.tierpark.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder",
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "walter",
+    "name": "Walter Zoo",
+    "city": "Gossau",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Zoo"
+    ],
+    "url": "https://www.walterzoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder",
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "langen",
+    "name": "Wildnispark Zürich – Langenberg",
+    "city": "Langnau am Albis",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.wildnispark.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder",
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "servion",
+    "name": "Zoo de Servion",
+    "city": "Servion",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Zoo"
+    ],
+    "url": "https://www.zoo-servion.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bruderhaus",
+    "name": "Wildpark Bruderhaus",
+    "city": "Winterthur",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Wildpark & Tierfreigehege",
+      "Tierpark"
+    ],
+    "url": "https://stadt.winterthur.ch/themen/freizeit-sport/parkanlagen-spielplaetze-wanderwege/wildpark-bruderhaus",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "peterpaul",
+    "name": "Wildpark Peter und Paul",
+    "city": "St. Gallen",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Wildpark & Tierfreigehege",
+      "Tierpark"
+    ],
+    "url": "https://www.wildpark-peterundpaul.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tierpark-biel",
+    "name": "Tierpark Biel",
+    "city": "Biel/Bienne",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Wildpark & Tierfreigehege",
+      "Tierpark"
+    ],
+    "url": "https://www.tierpark-biel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "al-maglio",
+    "name": "Zoo al Maglio",
+    "city": "Magliaso",
+    "country": "CH",
+    "canton": "TI",
+    "categories": [
+      "Zoo"
+    ],
+    "url": "https://www.zooalmaglio.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "lange-erlen",
+    "name": "Tierpark Lange Erlen",
+    "city": "Basel",
+    "country": "CH",
+    "canton": "BS",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.erlen-verein.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "knie",
+    "name": "Knies Kinderzoo",
+    "city": "Rapperswil-Jona",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.knieskinderzoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "roggenhausen",
+    "name": "Wildpark Roggenhausen",
+    "city": "Aarau",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.roggenhausen.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "plaettli",
+    "name": "Plättli Zoo",
+    "city": "Frauenfeld",
+    "country": "CH",
+    "canton": "TG",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.plaettli-zoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "kamelhof",
+    "name": "Kamelhof Olmerswil",
+    "city": "Neukirch an der Thur",
+    "country": "CH",
+    "canton": "TG",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.kamelhof.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.kamelhof.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bioparc",
+    "name": "Bioparc Genève",
+    "city": "Bellevue",
+    "country": "CH",
+    "canton": "GE",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.bioparc-geneve.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tier-lang",
+    "name": "Tierpark Langenthal",
+    "city": "Langenthal",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.langenthal.ch/sehenswuerdigkeiten/4791",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.langenthal.ch/sehenswuerdigkeiten/4791"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "weihermaetteli",
+    "name": "Tierpark Weihermätteli",
+    "city": "Liestal",
+    "country": "CH",
+    "canton": "BL",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.tierpark-weihermaetteli.ch/besucher-infos/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "garenne",
+    "name": "Zoo La Garenne",
+    "city": "Le Vaud",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.lagarenne.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tropiquarium",
+    "name": "Tropiquarium de Servion",
+    "city": "Servion",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Aquarium & Terrarium",
+      "Zoo"
+    ],
+    "url": "https://www.tropiquarium.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "juraparc",
+    "name": "Juraparc",
+    "city": "Vallorbe",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.juraparc.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "marecottes",
+    "name": "Zoo des Marécottes",
+    "city": "Les Marécottes",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.zoo-alpin.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "sikypark",
+    "name": "Sikypark – Schweizer Tierrettungspark",
+    "city": "Crémines",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.sikypark.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "hasel",
+    "name": "Zoo Hasel",
+    "city": "Remigen",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.zoo-hasel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.zoo-hasel.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "heitern",
+    "name": "Wildpark Heitern und Volière",
+    "city": "Zofingen",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Wildpark & Tierfreigehege",
+      "Tierpark"
+    ],
+    "url": "https://www.zofingen.ch/freizeit/freizeitangebote/hirschpark-voliere.html/214",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.zofingen.ch/freizeit/freizeitangebote/hirschpark-voliere.html/214"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tonis",
+    "name": "Toni's Zoo",
+    "city": "Rothenburg",
+    "country": "CH",
+    "canton": "LU",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.toniszoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "schlangen",
+    "name": "Schlangenzoo Eschlikon",
+    "city": "Eschlikon",
+    "country": "CH",
+    "canton": "TG",
+    "categories": [
+      "Aquarium & Terrarium",
+      "Zoo"
+    ],
+    "url": "https://www.schlangenzoo.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "hirsch-lu",
+    "name": "Hirschpark Luzern",
+    "city": "Luzern",
+    "country": "CH",
+    "canton": "LU",
+    "categories": [
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://www.hirschpark-luzern.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.hirschpark-luzern.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tier-zurzach",
+    "name": "Tierpark Bad Zurzach",
+    "city": "Bad Zurzach",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://tierpark-badzurzach.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "tier-kreuzlingen",
+    "name": "Tierpark Kreuzlingen",
+    "city": "Kreuzlingen",
+    "country": "CH",
+    "canton": "TG",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://tierpark-kreuzlingen.ch/park/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://tierpark-kreuzlingen.ch/park/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "wannenwis",
+    "name": "Erlebnisbauernhof Wannenwis",
+    "city": "Waldkirch",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://wannenwis.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://wannenwis.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "ambigua",
+    "name": "Vogelpark Ambigua",
+    "city": "Zeihen",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.ambigua.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "seeteufel",
+    "name": "Erlebniswelt Seeteufel",
+    "city": "Studen",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Zoo",
+      "Tierpark"
+    ],
+    "url": "https://www.seeteufel.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "jeuss",
+    "name": "Tierpark Jeuss",
+    "city": "Jeuss",
+    "country": "CH",
+    "canton": "FR",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://tierpark-jeuss.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://tierpark-jeuss.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "voliere-zug",
+    "name": "Volière Zug",
+    "city": "Zug",
+    "country": "CH",
+    "canton": "ZG",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://voliere-zug.jimdoweb.com/volieren/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.wzs.ch/institutionen",
+      "https://voliere-zug.jimdoweb.com/volieren/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "sitterdorf",
+    "name": "Freizeitpark und Minizoo Sitterdorf",
+    "city": "Sitterdorf",
+    "country": "CH",
+    "canton": "TG",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.erlebnisflugplatz.ch/deu/freizeitpark.shtml",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
+      "https://www.erlebnisflugplatz.ch/deu/freizeitpark.shtml"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "rinerhorn",
+    "name": "Alpenstreichelzoo Rinerhorn",
+    "city": "Davos",
+    "country": "CH",
+    "canton": "GR",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.davos.ch/erleben/familien/spielplaetze/spielplatz-davos-rinerhorn",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
+      "https://www.davos.ch/erleben/familien/spielplaetze/spielplatz-davos-rinerhorn"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "petit-oiseau",
+    "name": "Cabane du Petit-Oiseau",
+    "city": "Rathvel / Châtel-St-Denis",
+    "country": "CH",
+    "canton": "FR",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.rathvel.ch/ete/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
+      "https://www.rathvel.ch/ete/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "augusta",
+    "name": "Tierpark Augusta Raurica",
+    "city": "Augst",
+    "country": "CH",
+    "canton": "BL",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.augustaraurica.ch/",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft.",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bird-neerach",
+    "name": "BirdLife-Naturzentrum Neeracherried",
+    "city": "Neerach",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft. Verbundseite; direkte Agenda noch zuzuordnen.",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bird-lasauge",
+    "name": "BirdLife-Naturzentrum La Sauge",
+    "city": "La Sauge bei Ins",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.birdlife.ch/lasauge",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
+      "https://www.birdlife.ch/lasauge"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "bird-klingnau",
+    "name": "BirdLife-Naturzentrum Klingnauer Stausee",
+    "city": "Kleindöttingen",
+    "country": "CH",
+    "canton": "AG",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://naturzentrum-klingnauerstausee.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "bird-pfaeffikon",
+    "name": "Naturzentrum Pfäffikersee",
+    "city": "Pfäffikon",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://naturzentrum-pfaeffikersee.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
+      "https://naturzentrum-pfaeffikersee.ch/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "aletsch",
+    "name": "Pro Natura Zentrum Aletsch",
+    "city": "Riederalp",
+    "country": "CH",
+    "canton": "VS",
+    "categories": [
+      "Naturzentrum",
+      "Botanischer Garten"
+    ],
+    "url": "https://www.pronatura-aletsch.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.pronatura.ch/de/zentren"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "champ-pittet",
+    "name": "Centre Pro Natura de Champ-Pittet",
+    "city": "Cheseaux-Noréaz",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.pronatura-champ-pittet.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.pronatura.ch/de/zentren"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "cerlatez",
+    "name": "Centre Nature Les Cerlatez",
+    "city": "Saignelégier",
+    "country": "CH",
+    "canton": "JU",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.centre-cerlatez.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.centre-cerlatez.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "schollenmuehle",
+    "name": "Naturzentrum Schollenmühle",
+    "city": "Altstätten",
+    "country": "CH",
+    "canton": "SG",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.myswitzerland.com/de-de/erlebnisse/naturzentrum-schollenmuehle-1/",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
+      "https://www.myswitzerland.com/de-de/erlebnisse/naturzentrum-schollenmuehle-1/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Direkte institutionsbezogene Terminquelle noch nicht zugeordnet; Verzeichnis wird separat geprüft."
+  },
+  {
+    "id": "glarnerland",
+    "name": "Naturzentrum Glarnerland",
+    "city": "Glarus",
+    "country": "CH",
+    "canton": "GL",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.naturzentrumglarnerland.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "silberweide",
+    "name": "Naturstation Silberweide",
+    "city": "Mönchaltorf",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.silberweide.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "thurauen",
+    "name": "Naturzentrum Thurauen",
+    "city": "Flaach",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Naturzentrum"
+    ],
+    "url": "https://www.naturzentrum-thurauen.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "rivière",
+    "name": "Maison de la Rivière",
+    "city": "Tolochenaz",
+    "country": "CH",
+    "canton": "VD",
+    "categories": [
+      "Naturzentrum",
+      "Naturmuseum"
+    ],
+    "url": "https://www.maisondelariviere.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "vogelwarte",
+    "name": "Schweizerische Vogelwarte – Besuchszentrum",
+    "city": "Sempach",
+    "country": "CH",
+    "canton": "LU",
+    "categories": [
+      "Naturzentrum",
+      "Naturmuseum"
+    ],
+    "url": "https://www.vogelwarte.ch/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.vogelwarte.ch/"
+    ],
+    "registry_checked_on": "2026-12-25"
+  },
+  {
+    "id": "sihlwald",
+    "name": "Wildnispark Zürich – Besucherzentrum Sihlwald",
+    "city": "Sihlwald",
+    "country": "CH",
+    "canton": "ZH",
+    "categories": [
+      "Naturzentrum",
+      "Naturmuseum"
+    ],
+    "url": "https://www.wildnispark.ch/de/parkbesuch/besucherzentrum-sihlwald",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://zoos.ch/mitglieder",
+      "https://www.wildnispark.ch/de/parkbesuch/besucherzentrum-sihlwald"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true
+  },
+  {
+    "id": "zpk-botanik",
+    "name": "Zentrum Paul Klee – botanische Themenausstellung",
+    "city": "Bern",
+    "country": "CH",
+    "canton": "BE",
+    "categories": [
+      "Botanische Ausstellungen"
+    ],
+    "url": "https://www.zpk.org/de/ausstellung/roberto-burle-marx",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
+      "https://www.zpk.org/de/ausstellung/roberto-burle-marx"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "restrict_discovery": true,
+    "note": "Thematische Zusammenarbeit mit dem BOGA. Die Ausstellung findet im Zentrum Paul Klee statt."
+  },
+  {
+    "id": "hoher-kasten",
+    "name": "Alpengarten Hoher Kasten",
+    "city": "Brülisau",
+    "country": "CH",
+    "canton": "AI",
+    "categories": [
+      "Botanischer Garten"
+    ],
+    "url": "https://www.hoherkasten.ch/entdecken/aktivitaeten/alpengarten/",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://www.hoherkasten.ch/entdecken/aktivitaeten/alpengarten/"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "",
+    "restrict_discovery": true
+  },
+  {
+    "id": "museum-ow",
+    "name": "Museum Obwalden – regionale Naturthemen",
+    "city": "Sarnen",
+    "country": "CH",
+    "canton": "OW",
+    "categories": [
+      "Naturkundliche Ausstellung"
+    ],
+    "url": "https://www.museum-obwalden.ch/faq",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.museum-obwalden.ch/faq"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Gemischtes Regionalmuseum mit Naturbezug; neue Dauerausstellung im Frühling 2027. Naturbezogene Termine gesondert prüfen.",
+    "restrict_discovery": true
+  },
+  {
+    "id": "blankenstein",
+    "name": "Tiergehege Blankenstein im Promenadenpark",
+    "city": "Schaffhausen",
+    "country": "CH",
+    "canton": "SH",
+    "categories": [
+      "Tierpark",
+      "Wildpark & Tierfreigehege"
+    ],
+    "url": "https://gehegeblankenstein.wixsite.com/tiergehege",
+    "enabled": true,
+    "source_kind": "operator",
+    "registry_sources": [
+      "https://gehegeblankenstein.wixsite.com/tiergehege"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "",
+    "restrict_discovery": true
+  },
+  {
+    "id": "wirzweli",
+    "name": "Eulenpfad und Tiererlebnisse Wirzweli",
+    "city": "Dallenwil",
+    "country": "CH",
+    "canton": "NW",
+    "categories": [
+      "Tierpark"
+    ],
+    "url": "https://www.nidwalden.com/de/regionen/regionen-partner/dallenwil-wirzweli",
+    "enabled": true,
+    "source_kind": "directory",
+    "registry_sources": [
+      "https://www.nidwalden.com/de/regionen/regionen-partner/dallenwil-wirzweli"
+    ],
+    "registry_checked_on": "2026-12-25",
+    "note": "Tourismusverzeichnis; direkte Betreiberquelle ergänzen.",
+    "restrict_discovery": true
   }
 ]

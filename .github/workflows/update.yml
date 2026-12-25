@@ -27,11 +27,15 @@ jobs:
           python-version: '3.12'
       - name: Parser-Tests
         run: python -m unittest discover -s tests -v
-      - name: Museumsquellen prüfen
-        if: github.event_name != 'push'
+      - name: Register zuerst veröffentlichen
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Einrichtungs- und Registerquellen prüfen
         run: python scripts/update.py
       - name: Änderungen sichern
-        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-12-25",
+  "note": "Breit angelegtes, quellengestütztes Register. Kein amtlicher Vollständigkeitsnachweis: VMS-Filter lieferte keine verlässliche Gesamtliste; kleine kommunale Gehege und private Anlagen können fehlen. Die Quellen werden täglich auf Erreichbarkeit und Änderungen geprüft; neue Einträge aus Verzeichnissen benötigen eine Zuordnung und Prüfung.",
+  "sources": [
+    {
+      "name": "Verband der Museen der Schweiz (VMS)",
+      "url": "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html"
+    },
+    {
+      "name": "Hortus Botanicus Helveticus (HBH)",
+      "url": "https://hortusbotanicushelveticus.ch/gaerten-3/"
+    },
+    {
+      "name": "Wildparks und Zoos der Schweiz",
+      "url": "https://www.wzs.ch/institutionen"
+    },
+    {
+      "name": "zooschweiz",
+      "url": "https://zoos.ch/mitglieder"
+    },
+    {
+      "name": "Schweizer ISIL-Verzeichnis",
+      "url": "https://www.isil.nb.admin.ch/de/?type=museum"
+    },
+    {
+      "name": "Schweiz Tourismus – Museen",
+      "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/"
+    },
+    {
+      "name": "Schweiz Tourismus – Zoos",
+      "url": "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/"
+    },
+    {
+      "name": "BirdLife Schweiz",
+      "url": "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren"
+    },
+    {
+      "name": "Pro Natura",
+      "url": "https://www.pronatura.ch/de/zentren"
+    },
+    {
+      "name": "Netzwerk Schweizer Naturzentren",
+      "url": "https://www.naturzentren.ch/"
+    }
+  ]
+}

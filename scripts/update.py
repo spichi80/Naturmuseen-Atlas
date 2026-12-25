@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Conservative, bounded public-source scanner. No missing event is deleted."""
 import datetime as dt
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
 import hashlib
 import json
 import pathlib
@@ -13,7 +15,7 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit, urldefrag
 
 BASE = pathlib.Path(__file__).resolve().parents[1] / "data"
-AGENT = "NaturmuseenAtlas/2.0 (public museum calendar index)"
+AGENT = "NaturmuseenAtlas/2.1 (public museum calendar index)"
 MONTHS = {x:i+1 for i,x in enumerate("Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split())}
 DATE = r"(\d{1,2})\.\s*("+"|".join(MONTHS)+r")\s*(\d{4})?"
 RANGE = re.compile(DATE + r"\s*(?:bis|–|—|-)\s*" + DATE, re.I)
@@ -85,6 +87,14 @@ def extract(doc,m,url,stamp):
             types=item.get("@type",[]); types=[types] if isinstance(types,str) else types
             if not isinstance(types,list): continue
             types={str(t).lower().split("/")[-1] for t in types}
+            if "newsarticle" in types and not m.get("restrict_discovery"):
+                title=item.get("headline") or item.get("name"); a=date(item.get("datePublished"))
+                if isinstance(title,str) and a:
+                    target=item.get("url"); target=urljoin(url,target) if isinstance(target,str) else url
+                    if not official(target,m["url"]): target=url
+                    e=record(m,title,a,a,target,"Aktualität","JSON-LD NewsArticle (Publikationsdatum)",stamp)
+                    if e:out.append(e)
+                continue
             if not (types&{"event","exhibitionevent","educationevent","visualartsevent","festival","childrensevent","theaterevent","eventseries"}):continue
             title=item.get("name"); a=date(item.get("startDate")); b=date(item.get("endDate"))
             if not isinstance(title,str) or not a: continue
@@ -105,6 +115,37 @@ def extract(doc,m,url,stamp):
                 if a and b:
                     e=record(m,heading,a,b,url,"Ausstellung","Offizielle Ausstellungsliste (Datumsbereich)",stamp)
                     if e:out.append(e)
+                heading=None
+    # UZH garden publishes named exhibition headings and a complete date range
+    # immediately underneath; if December precedes February, infer the preceding year.
+    if m["id"]=="bg-zh" and "/Ausstellungen.html" in url:
+        heading=None
+        for tag,s in doc.blocks:
+            if tag.startswith("h"):
+                heading=re.sub(r'^(?:Fokusausstellung|Sonderausstellung)\s*["«]?','',s,flags=re.I).strip(' "«»') if re.match(r'(Fokusausstellung|Sonderausstellung)',s,re.I) else None
+            elif heading and (span:=RANGE.search(s)) and re.match(r'(Fokusausstellung|Sonderausstellung)',s,re.I):
+                d1,mo1,y1,d2,mo2,y2=span.groups()
+                if y1 or y2:
+                    first=int(y1 or y2)
+                    if not y1 and MONTHS[mo1.capitalize()]>MONTHS[mo2.capitalize()]:first-=1
+                    a=german(d1,mo1,first);b=german(d2,mo2,y2 or y1)
+                    e=record(m,heading,a,b,url,"Ausstellung","Offizielle botanische Ausstellungsliste",stamp)
+                    if e:out.append(e)
+                heading=None
+    # Urnäsch has a single special-exhibition page, with a numeric full range.
+    if m["id"]=="urnaesch" and ("/sonderausstellung" in url):
+        rx=re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})\s*[–—-]\s*(\d{1,2})\.(\d{1,2})\.(\d{4})")
+        heading=None
+        for tag,s in doc.blocks:
+            if tag.startswith("h") and "wildtiere und jagd erleben" in s.casefold():
+                heading="Wild. Wald. Wir. – Wildtiere und Jagd erleben"
+            if heading and (span:=rx.search(s)):
+                try:
+                    d1,mo1,y1,d2,mo2,y2=map(int,span.groups())
+                    a=dt.date(y1,mo1,d1).isoformat();b=dt.date(y2,mo2,d2).isoformat()
+                    e=record(m,heading,a,b,url,"Ausstellung","Offizielle Sonderausstellung",stamp)
+                    if e:out.append(e)
+                except ValueError:pass
                 heading=None
     # Thurgau agenda lists a full calendar date immediately before an event heading.
     if m["id"]=="tg" and "/veranstaltungen.html/" in url:
@@ -145,7 +186,7 @@ def fetch(url,check_robots=True):
         if check_robots and "html" not in f.headers.get("Content-Type","").lower():raise ValueError("Kein HTML")
         return f.geturl(),f.read(2_000_000).decode(f.headers.get_content_charset() or "utf-8","replace")
 def candidates(doc,url,m):
-    terms=re.compile("sonderausstell|expositions?|mostre|exhibition|veranstalt|agenda|event|programm|calendrier|calendario",re.I)
+    terms=re.compile("sonderausstell|ausstellungen|expositions?|mostre|exhibition|veranstalt|agenda|event|programm|calendrier|calendario|aktuelles|actualit|news|notizie",re.I)
     items=[]
     for href,text in doc.links:
         target=urldefrag(urljoin(url,href))[0]
@@ -154,7 +195,7 @@ def candidates(doc,url,m):
             items.append(target)
     return items[:3]
 def snapshot(museums,events,status,changes):
-    write("snapshot",dict(museums=museums,events=events,status=status,changes=changes))
+    write("snapshot",dict(museums=museums,events=events,status=status,changes=changes,coverage=load("coverage")))
 def merge(old,event,changes,stamp):
     # Match previously imported entries by title and date as well as key.
     key=event["id"]; previous=old.get(key)
@@ -168,33 +209,78 @@ def merge(old,event,changes,stamp):
     else:typ=None
     if typ:changes.append(dict(at=stamp,type=typ,event_id=key,museum_id=event["museum_id"],title=event["title"],before={k:previous.get(k) for k in ("start","end","cancelled")} if previous else None,after={k:event.get(k) for k in ("start","end","cancelled")}))
     old[key]=event
+def scan_museum(m,stamp,previous):
+    queue=list(dict.fromkeys(m.get("sources",[])+[m["url"]])); visited=set(); source_status=[]; found={}
+    while queue and len(visited)<5:
+        url=queue.pop(0)
+        if url in visited or not official(url,m["url"]):continue
+        visited.add(url); item={"url":url,"checked_at":stamp,"found":0,"status":"error"}
+        try:
+            final,html=fetch(url); doc=Document(html)
+            hits=extract(doc,m,final,stamp); item.update(status="reachable",found=len(hits))
+            for e in hits: found[e["id"]]=e
+            if len(visited)==1 and not m.get("restrict_discovery"):queue.extend(candidates(doc,final,m))
+        except (urllib.error.URLError,OSError,ValueError,UnicodeError) as e:item["note"]=str(e)[:220]
+        source_status.append(item); time.sleep(.4)
+    success=sum(x["status"]=="reachable" for x in source_status); errors=len(source_status)-success
+    state="structured_data_found" if found else "page_reachable_no_structured_events" if success else "error"
+    note=("Teilweise ausgelesen; Vollständigkeit nicht garantiert" if found else "Keine Termine maschinell erkannt; manuelle Prüfung nötig" if success else "Keine Quelle erfolgreich erreicht")
+    if errors: note+=f"; {errors} Quellenfehler"
+    status=dict(id=m["id"],name=m["name"],url=m["url"],checked_at=stamp,last_success=stamp if success else previous.get(m["id"],{}).get("last_success"),status=state,found=len(found),note=note,sources=source_status)
+    print(m["name"],state,len(found),flush=True)
+    return status,list(found.values())
+
+def grouped_scan(museums,stamp,previous):
+    # One worker per host group: shared institutional sites are not hit concurrently.
+    groups=defaultdict(list)
+    for m in museums:
+        if m.get("enabled",True) and m.get("source_kind")!="directory":groups[host(m["url"])].append(m)
+    def work(group):return [scan_museum(m,stamp,previous) for m in group]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return [pair for group in pool.map(work,groups.values()) for pair in group]
+
+def registry_check(museums,coverage,previous,stamp):
+    urls=set(s["url"] for s in coverage["sources"])
+    for m in museums:
+        if m.get("source_kind")=="directory":
+            urls.update(m.get("registry_sources",[]));urls.add(m["url"])
+    old={s["url"]:s for s in previous.get("sources",[])}
+    def check(url):
+        entry={"url":url,"checked_at":stamp,"status":"error","last_success":old.get(url,{}).get("last_success"),"digest":old.get(url,{}).get("digest")}
+        try:
+            _,html=fetch(url);doc=Document(html)
+            # Hash link text and paths, not volatile render IDs or the full HTML.
+            links=sorted(set(clean(t) for _,t in doc.links if t))
+            digest=hashlib.sha256("\n".join(links).encode()).hexdigest()
+            entry.update(status="reachable",last_success=stamp,digest=digest,changed=bool(entry["digest"] and entry["digest"]!=digest))
+        except (urllib.error.URLError,OSError,ValueError,UnicodeError) as e:entry["note"]=str(e)[:220]
+        time.sleep(.4)
+        return entry
+    groups=defaultdict(list)
+    for url in sorted(urls):groups[host(url)].append(url)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        checks=[result for group in pool.map(lambda urls:[check(u) for u in urls],groups.values()) for result in group]
+    return {"sources":checks,"note":"Änderungen sind ein Prüfsignal, kein automatisch bestätigter Neueintrag."}
+
 def main():
     stamp=now(); museums=load("museums"); old={x["id"]:x for x in load("events")}; changes=load("changes"); statuses=[]
-    previous={s["id"]:s for s in load("status").get("museums",[])}
+    prev_status=load("status"); previous={s["id"]:s for s in prev_status.get("museums",[])}
+    for status,hits in grouped_scan(museums,stamp,previous):
+        statuses.append(status)
+        for event in hits:merge(old,event,changes,stamp)
+    registry=registry_check(museums,load("coverage"),prev_status.get("registry",{}),stamp)
+    checks={s["url"]:s for s in registry["sources"]}
     for m in museums:
-        if not m.get("enabled",True):continue
-        queue=list(dict.fromkeys(m.get("sources",[])+[m["url"]])); visited=set(); source_status=[]; found={}
-        while queue and len(visited)<5:
-            url=queue.pop(0)
-            if url in visited or not official(url,m["url"]):continue
-            visited.add(url); item={"url":url,"checked_at":stamp,"found":0,"status":"error"}
-            try:
-                final,html=fetch(url); doc=Document(html)
-                hits=extract(doc,m,final,stamp); item.update(status="reachable",found=len(hits))
-                for e in hits: found[e["id"]]=e
-                if len(visited)==1:queue.extend(candidates(doc,final,m))
-            except (urllib.error.URLError,OSError,ValueError,UnicodeError) as e:item["note"]=str(e)[:220]
-            source_status.append(item); time.sleep(.4)
-        for e in found.values(): merge(old,e,changes,stamp)
-        success=sum(x["status"]=="reachable" for x in source_status); errors=len(source_status)-success
-        state="structured_data_found" if found else "page_reachable_no_structured_events" if success else "error"
-        note=("Teilweise ausgelesen; Vollständigkeit nicht garantiert" if found else "Keine Termine maschinell erkannt; manuelle Prüfung nötig" if success else "Keine Quelle erfolgreich erreicht")
-        if errors: note+=f"; {errors} Quellenfehler"
-        statuses.append(dict(id=m["id"],name=m["name"],url=m["url"],checked_at=stamp,last_success=stamp if success else previous.get(m["id"],{}).get("last_success"),status=state,found=len(found),note=note,sources=source_status))
-        print(m["name"],state,len(found),flush=True)
+        if not m.get("enabled",True) or m.get("source_kind")!="directory":continue
+        sources=[checks[u] for u in dict.fromkeys(m.get("registry_sources",[])+[m["url"]]) if u in checks]
+        success=any(s["status"]=="reachable" for s in sources)
+        statuses.append(dict(id=m["id"],name=m["name"],url=m["url"],checked_at=stamp,last_success=stamp if success else previous.get(m["id"],{}).get("last_success"),status="directory_only",found=0,note="Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",sources=sources))
+    # Record source changes separately from events; no automatic deletion or false addition.
+    for r in registry["sources"]:
+        if r.get("changed"):changes.append(dict(at=stamp,type="registry_changed",url=r["url"],title="Registerquelle verändert – Zuordnung prüfen"))
     events=sorted(old.values(),key=lambda e:(e.get("start") or "",e["title"]))
-    summary=dict(registered=len(museums),checked=len(statuses),structured=sum(s["status"]=="structured_data_found" for s in statuses),needs_review=sum(s["status"]=="page_reachable_no_structured_events" for s in statuses),errors=sum(s["status"]=="error" for s in statuses),events=len(events))
-    status=dict(last_run=stamp,museums=statuses,summary=summary)
+    summary=dict(registered=len(museums),checked=sum(s["status"]!="directory_only" for s in statuses),directory_checked=sum(s["status"]=="directory_only" for s in statuses),unconfigured=sum(m.get("source_kind")=="directory" for m in museums),structured=sum(s["status"]=="structured_data_found" for s in statuses),needs_review=sum(s["status"]=="page_reachable_no_structured_events" for s in statuses),errors=sum(s["status"]=="error" for s in statuses),events=len(events))
+    status=dict(last_run=stamp,museums=statuses,summary=summary,registry=registry)
     changes=changes[-1000:]
     write("events",events);write("status",status);write("changes",changes);snapshot(museums,events,status,changes)
     print(json.dumps(summary,ensure_ascii=False),flush=True)

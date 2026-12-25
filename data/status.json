@@ -840,11 +840,16 @@
     }
   ],
   "summary": {
-    "registered": 25,
+    "registered": 158,
     "checked": 25,
     "structured": 3,
     "needs_review": 18,
     "errors": 4,
-    "events": 47
+    "events": 53,
+    "unconfigured": 13
+  },
+  "registry": {
+    "sources": [],
+    "note": "Verzeichnisprüfung startet beim nächsten täglichen Prüflauf."
   }
 }
