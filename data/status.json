@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-25T10:33:25+00:00",
+  "last_run": "2026-12-26T10:59:33+00:00",
   "museums": [
     {
       "id": "zh",
       "name": "Naturhistorisches Museum UZH",
       "url": "https://www.nmz.uzh.ch/de/agenda.html",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -13,7 +13,7 @@
       "sources": [
         {
           "url": "https://www.nmz.uzh.ch/de/agenda.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -24,33 +24,33 @@
       "id": "wi",
       "name": "Naturmuseum Winterthur",
       "url": "https://natur.winterthur.ch/veranstaltungen",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://natur.winterthur.ch/veranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://natur.winterthur.ch/museum/newsletter",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://natur.winterthur.ch/ausstellungen/aktuelle-ausstellung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://natur.winterthur.ch/ausstellungen/dauerausstellung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -60,33 +60,15 @@
       "id": "so",
       "name": "Naturmuseum Solothurn",
       "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturmuseum-so.ch/ausstellungen/aktuelle-sonderausstellung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturmuseum-so.ch/ausstellungen/schwimmen-und-fliegen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturmuseum-so.ch/ausstellungen/360-virtuelle-tour/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -96,33 +78,33 @@
       "id": "lu",
       "name": "Museum Luzern",
       "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.museumluzern.ch/was-laeuft/sonderausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumluzern.ch/was-laeuft/veranstaltungskalender",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumluzern.ch/angebote-und-veranstaltungen/kinder-und-familien/figurentheater-petruschka",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumluzern.ch/angebote-und-veranstaltungen/erwachsene-und-jugendliche/tim-tam",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -132,33 +114,33 @@
       "id": "bs",
       "name": "Naturhistorisches Museum Basel",
       "url": "https://www.nmbs.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.nmbs.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbs.ch/de/ausstellungen.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbs.ch/de/ausstellungen/sonderausstellung.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbs.ch/de/ausstellungen/dauerausstellungen.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -168,33 +150,33 @@
       "id": "fr",
       "name": "Naturhistorisches Museum Freiburg",
       "url": "https://www.fr.ch/de/nhmf",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.fr.ch/de/nhmf",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fr.ch/de/nhmf/die-sonderausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fr.ch/de/mhnf/evenements",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fr.ch/de/nhmf/projektetappen-und-agenda",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -204,33 +186,33 @@
       "id": "st",
       "name": "Staatliches Museum für Naturkunde Stuttgart",
       "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.naturkundemuseum-bw.de/ausstellungen/sonderausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.naturkundemuseum-bw.de/en/exhibition/special-exhibition",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.naturkundemuseum-bw.de/besuch/veranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.naturkundemuseum-bw.de/ausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -240,35 +222,18 @@
       "id": "aa",
       "name": "Naturama Aargau",
       "url": "https://www.naturama.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.naturama.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.naturama.ch/museum/ausstellungen/sonderausstellung-die-katze-unser-wildes-haustier",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.naturama.ch/museum/ausstellungen/dauerausstellung-aargauer-zeitreise",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.naturama.ch/museum/ausstellungen/dauerausstellung-cool-down-aargau",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -276,33 +241,33 @@
       "id": "be",
       "name": "Naturhistorisches Museum Bern",
       "url": "https://www.nmbe.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.nmbe.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbe.ch/en/exhibition-and-events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbe.ch/en/programme",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.nmbe.ch/en/our-offer/your-event",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -312,39 +277,39 @@
       "id": "sg",
       "name": "Naturmuseum St. Gallen",
       "url": "https://naturmuseumsg.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 3,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://naturmuseumsg.ch/aktuell/sonderausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 3,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseumsg.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/fuehrungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseumsg.ch/aktuell/veranstaltungen/kinderanlaesse/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -354,33 +319,33 @@
       "id": "do",
       "name": "inatura",
       "url": "https://www.inatura.at/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.inatura.at/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.inatura.at/veranstaltungen/angebote-fuer-paedagoginnen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.inatura.at/veranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.inatura.at/veranstaltungen/veranstaltungsprogramm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -390,33 +355,33 @@
       "id": "li",
       "name": "Liechtensteinisches LandesMuseum",
       "url": "https://www.landesmuseum.li/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 15,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://www.landesmuseum.li/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.landesmuseum.li/en/exhibitions/current-exhibitions",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 6,
           "status": "reachable"
         },
         {
           "url": "https://www.landesmuseum.li/en/exhibitions/future-exhibitions",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.landesmuseum.li/en/exhibitions/past-exhibitions",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 10,
           "status": "reachable"
         }
@@ -426,7 +391,7 @@
       "id": "gr",
       "name": "Muséum d’histoire naturelle",
       "url": "https://museum-grenoble.fr/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -434,7 +399,7 @@
       "sources": [
         {
           "url": "https://museum-grenoble.fr/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "Weiterleitung ausserhalb der offiziellen Domain"
@@ -445,33 +410,33 @@
       "id": "ly",
       "name": "Musée des Confluences",
       "url": "https://www.museedesconfluences.fr/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.museedesconfluences.fr/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museedesconfluences.fr/fr/expositions/parcours-permanent",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museedesconfluences.fr/fr/le-musee/actualites?field_tags_target_id=All",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -481,33 +446,33 @@
       "id": "tr",
       "name": "MUSE – Museo delle Scienze",
       "url": "https://www.muse.it/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.muse.it/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.muse.it/eventi/ioai-dialogo-tra-intelligenze-2026/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.muse.it/eventi/parlamento-della-biodiversita-2026/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.muse.it/eventi/water-flow-acqua-arte-scienza-umanita-2026/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -517,7 +482,7 @@
       "id": "mi",
       "name": "Museo Civico di Storia Naturale",
       "url": "https://museodistorianaturalemilano.it/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -525,7 +490,7 @@
       "sources": [
         {
           "url": "https://museodistorianaturalemilano.it/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "HTTP Error 403: Forbidden"
@@ -536,33 +501,33 @@
       "id": "aa2",
       "name": "Sauriermuseum Aathal",
       "url": "https://sauriermuseum.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://sauriermuseum.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum.ch/inhalt/uber-uns/newsletter",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum.ch/inhalt/museum/ausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum.ch/inhalt/angebote/events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -572,33 +537,33 @@
       "id": "ch",
       "name": "Bündner Naturmuseum",
       "url": "https://naturmuseum.gr.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://naturmuseum.gr.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/Seiten/Alle-Angebote.aspx",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/fuehrungen/Seiten/start.aspx",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturmuseum.gr.ch/de/Angebote/veranstaltungen/vortraege/Seiten/AlleVortraege.aspx",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -608,7 +573,7 @@
       "id": "tg",
       "name": "Naturmuseum Thurgau",
       "url": "https://naturmuseum.tg.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -616,35 +581,35 @@
       "sources": [
         {
           "url": "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung.html/15569",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
         },
         {
           "url": "https://naturmuseum.tg.ch/de/ausstellungen/kabinettausstellung.html/15571",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
         },
         {
           "url": "https://naturmuseum.tg.ch/de/angebote/veranstaltungen.html/15551",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
         },
         {
           "url": "https://naturmuseum.tg.ch/de/ausstellungen/sonderausstellung/vorschau.html/18117",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
         },
         {
           "url": "https://naturmuseum.tg.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -655,33 +620,33 @@
       "id": "ka",
       "name": "Naturkundemuseum Karlsruhe",
       "url": "https://www.smnk.de/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.smnk.de/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.smnk.de/museum/aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.smnk.de/ausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.smnk.de/ausstellungen/wegweiser/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -691,27 +656,27 @@
       "id": "fb",
       "name": "Museum Natur und Mensch",
       "url": "https://museen.freiburg.de/museen/mnm",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://museen.freiburg.de/museen/mnm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museen.freiburg.de/aktuelles",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museen.freiburg.de/museen/mnm/sonderausstellungen-mnm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -721,33 +686,33 @@
       "id": "co",
       "name": "Musée d’histoire naturelle",
       "url": "https://www.museumcolmar.org/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.museumcolmar.org/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumcolmar.org/expositions-cours",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumcolmar.org/expositions-a-louer",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museumcolmar.org/actualites/stromatolite-0",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -757,33 +722,33 @@
       "id": "to",
       "name": "Museo Regionale di Scienze Naturali",
       "url": "https://mrsntorino.it/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://mrsntorino.it/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://mrsntorino.it/it/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://mrsntorino.it/it/eventi/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://mrsntorino.it/it/news/gli-orari-natalizi-del-mrsn/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -793,33 +758,33 @@
       "id": "frick",
       "name": "Sauriermuseum Frick",
       "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://sauriermuseum-frick.ch/besucherinfo/infos/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/aktuell/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://sauriermuseum-frick.ch/ausstellung/sonderausstellung/briefmarken-2017/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -829,18 +794,35 @@
       "id": "jur",
       "name": "JURASSICA Museum",
       "url": "https://www.porrentruy.ch/museesetgaleries/66922",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:12:49+00:00",
-      "status": "error",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
+      "status": "page_reachable_no_structured_events",
       "found": 0,
-      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
+      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.porrentruy.ch/museesetgaleries/66922",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "error",
-          "note": "<urlopen error timed out>"
+          "status": "reachable"
+        },
+        {
+          "url": "https://www.porrentruy.ch/agenda",
+          "checked_at": "2026-12-26T10:59:33+00:00",
+          "found": 0,
+          "status": "reachable"
+        },
+        {
+          "url": "https://www.porrentruy.ch/nouvelles",
+          "checked_at": "2026-12-26T10:59:33+00:00",
+          "found": 0,
+          "status": "reachable"
+        },
+        {
+          "url": "https://www.porrentruy.ch/programmeetbilandelegislature",
+          "checked_at": "2026-12-26T10:59:33+00:00",
+          "found": 0,
+          "status": "reachable"
         }
       ]
     },
@@ -848,15 +830,15 @@
       "id": "olten",
       "name": "Naturmuseum Olten – Haus der Museen",
       "url": "https://hausdermuseen.ch/naturmuseum",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://hausdermuseen.ch/naturmuseum",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -866,33 +848,33 @@
       "id": "ne",
       "name": "Muséum d'histoire naturelle de Neuchâtel",
       "url": "https://museum-neuchatel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://museum-neuchatel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museum-neuchatel.ch/expositions/exposition-temporaire-paresseux-lexposition-que-vous-aurez-la-flemme-daller-voir/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museum-neuchatel.ch/itinerance/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://museum-neuchatel.ch/expositions-passees/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -902,7 +884,7 @@
       "id": "vd",
       "name": "Naturéum – Palais de Rumine",
       "url": "https://www.natureum.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -910,7 +892,7 @@
       "sources": [
         {
           "url": "https://www.natureum.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "HTTP Error 404: Not Found"
@@ -921,15 +903,15 @@
       "id": "bg-lausanne",
       "name": "Naturéum – Jardin botanique cantonal",
       "url": "https://natureum.ch/fr/infos-pratiques/acces/jardin-botanique",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://natureum.ch/fr/infos-pratiques/acces/jardin-botanique",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -939,15 +921,15 @@
       "id": "bg-thomasia",
       "name": "Jardin alpin La Thomasia",
       "url": "https://natureum.ch/fr/decouvrir/collections/jardin-alpin",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://natureum.ch/fr/decouvrir/collections/jardin-alpin",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -957,33 +939,33 @@
       "id": "vs",
       "name": "Naturmuseum Wallis",
       "url": "https://www.musee-nature-valais.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.musee-nature-valais.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://musee-nature-valais.ch/expositions/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://musee-nature-valais.ch/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://musee-nature-valais.ch/exposition-nature/poules-du-sauvage-au-domestique/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -993,33 +975,33 @@
       "id": "ti",
       "name": "Museo cantonale di storia naturale",
       "url": "https://www.ti.ch/mcsn",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.ti.ch/mcsn",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www4.ti.ch/dt/da/mcsn/temi/mcsn/mostre/mostra-permanente",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www4.ti.ch/dt/da/mcsn/temi/mcsn/mostre/mostre-temporanee/conosci-gli-uccelli-dei-prati",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www4.ti.ch/dt/da/mcsn/temi/mcsn/mostre/mostre-temporanee",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1029,35 +1011,18 @@
       "id": "sh",
       "name": "Museum zu Allerheiligen – Naturkunde und Museum Stemmler",
       "url": "https://www.allerheiligen.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.allerheiligen.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://allerheiligen.ch/ausstellungen/sonderausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://allerheiligen.ch/ausstellungen/dauerausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://allerheiligen.ch/ausstellungen/ausstellung/versorgt-verdingt-vergessen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -1065,33 +1030,33 @@
       "id": "bl",
       "name": "Museum.BL",
       "url": "https://www.museum.bl.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.museum.bl.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museum.bl.ch/ausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museum.bl.ch/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museum.bl.ch/services/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1101,27 +1066,27 @@
       "id": "muzoo",
       "name": "MUZOO",
       "url": "https://www.muzoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.muzoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://muzoo.ch/expositions/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://muzoo.ch/infos-pratiques/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1131,35 +1096,18 @@
       "id": "nationalpark",
       "name": "Nationalparkzentrum",
       "url": "https://www.nationalpark.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.nationalpark.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://nationalpark.ch/aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://nationalpark.ch/besuchen/raummiete/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://nationalpark.ch/medianews/eidgenoessische-nationalparkkommission-tagt-in-bern/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "Remote end closed connection without response"
         }
       ]
     },
@@ -1167,33 +1115,33 @@
       "id": "alpines",
       "name": "ALPS – Alpines Museum der Schweiz",
       "url": "https://www.alps.museum/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.alps.museum/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://alps.museum/ausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://alps.museum/veranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://alps.museum/ausstellungen/fundbuero-online",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1203,33 +1151,33 @@
       "id": "gletschergarten",
       "name": "Gletschergarten Luzern",
       "url": "https://www.gletschergarten.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.gletschergarten.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://gletschergarten.ch/de/events/alle-events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://gletschergarten.ch/de/besuch/fuehrungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://gletschergarten.ch/de/events/eventbilder",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1239,21 +1187,15 @@
       "id": "oberhasli",
       "name": "Naturmuseum Oberhasli",
       "url": "https://www.naturmuseum.org/l1/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.naturmuseum.org/l1/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.naturmuseum.org/l1/sonderausstellung-naturmuseum-oberhasli-meiringen-berner-oberland-schweiz.php",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1263,15 +1205,15 @@
       "id": "tiersammlung-stans",
       "name": "Tiersammlung Kollegium St. Fidelis",
       "url": "https://www.kollegistans.ch/sammlungen/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.kollegistans.ch/sammlungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1281,15 +1223,15 @@
       "id": "cristallina",
       "name": "Mineralienmuseum Cristallina",
       "url": "https://www.uniun-cristallina.ch/museum/infos",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.uniun-cristallina.ch/museum/infos",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1299,15 +1241,15 @@
       "id": "kristall-guttannen",
       "name": "kriSTALL",
       "url": "https://kristall-guttannen.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://kristall-guttannen.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1317,27 +1259,27 @@
       "id": "earth-martigny",
       "name": "Musée des sciences de la Terre",
       "url": "https://www.sciencesdelaterre.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.sciencesdelaterre.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.sciencesdelaterre.ch/expositions/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.sciencesdelaterre.ch/exposition",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1347,24 +1289,17 @@
       "id": "schmelzra",
       "name": "Museum Schmelzra",
       "url": "https://www.schmelzra.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig; 1 Quellenfehler",
+      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.schmelzra.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
-        },
-        {
-          "url": "https://www.schmelzra.ch/bainvgnue/fileadmin/user_upload/documents/Preventiv_2026.xls",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "error",
-          "note": "Weiterleitung ausserhalb der offiziellen Domain"
         }
       ]
     },
@@ -1372,15 +1307,15 @@
       "id": "w-nature",
       "name": "World Nature Forum",
       "url": "https://wnf.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://wnf.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1390,21 +1325,15 @@
       "id": "sardona",
       "name": "Tektonikarena Sardona",
       "url": "https://www.unesco-sardona.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.unesco-sardona.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://unesco-sardona.ch/aktuelles",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1414,33 +1343,33 @@
       "id": "beatus",
       "name": "St. Beatus-Höhlen – Höhlenmuseum",
       "url": "https://www.beatushoehlen.swiss/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.beatushoehlen.swiss/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.beatushoehlen.swiss/reiseveranstalter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.beatushoehlen.swiss/anlass-anfragen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.beatushoehlen.swiss/eventlocation/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1450,33 +1379,33 @@
       "id": "cavaglia",
       "name": "Gletschergarten Cavaglia",
       "url": "https://www.ggc.swiss/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.ggc.swiss/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://ggc.swiss/it/info/attualita/15-agenda/130-gigante-grummo-2027",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://ggc.swiss/it/info/attualita/15-agenda",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://ggc.swiss/it/info/attualita/15-agenda/128-festeggia-il-1-agosto-al-giardino-dei-ghiacciai",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1486,33 +1415,33 @@
       "id": "herznach",
       "name": "Bergwerkmuseum Herznach",
       "url": "https://www.bergwerkherznach.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.bergwerkherznach.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.bergwerkherznach.ch/ueber-uns/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.bergwerkherznach.ch/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.bergwerkherznach.ch/veranstaltungen/güggelifest-2026/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "'ascii' codec can't encode character '\\xfc' in position 22: ordinal not in range(128)"
@@ -1523,27 +1452,27 @@
       "id": "salvatore",
       "name": "Museo San Salvatore",
       "url": "https://www.montesansalvatore.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.montesansalvatore.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://montesansalvatore.ch/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.montesansalvatore.ch/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1553,15 +1482,15 @@
       "id": "sedrun",
       "name": "Museum La Truaisch – Mineraliensammlung",
       "url": "https://www.tujetsch.ch/de/tourismus-freizeit/museum-la-truaisch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tujetsch.ch/de/tourismus-freizeit/museum-la-truaisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1571,7 +1500,7 @@
       "id": "braunwald",
       "name": "Alpinmuseum Braunwald",
       "url": "https://www.alpinmuseum-gl.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -1579,7 +1508,7 @@
       "sources": [
         {
           "url": "https://www.alpinmuseum-gl.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "HTTP Error 403: Forbidden"
@@ -1590,7 +1519,7 @@
       "id": "heiden",
       "name": "Museum Heiden – Naturhistorische Sammlung",
       "url": "https://www.heiden.ch/sehenswertes/5554",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -1598,7 +1527,7 @@
       "sources": [
         {
           "url": "https://www.heiden.ch/sehenswertes/5554",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -1609,21 +1538,21 @@
       "id": "montorge",
       "name": "Maison de la nature de Montorge",
       "url": "https://www.maisondelanature.ch/montorge",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.maisondelanature.ch/montorge",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.maisondelanature.ch/events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1633,17 +1562,18 @@
       "id": "bettmerhorn",
       "name": "Gletscherwelt Bettmerhorn",
       "url": "https://www.aletscharena.ch/ueber-die-region/poi/gletscherwelt-bettmerhorn",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.aletscharena.ch/ueber-die-region/poi/gletscherwelt-bettmerhorn",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "The read operation timed out"
         }
       ]
     },
@@ -1651,15 +1581,15 @@
       "id": "landshut",
       "name": "Schweizer Museum für Wild und Jagd – Schloss Landshut",
       "url": "https://www.schlosslandshut.ch/de/museum-ausstellungen/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.schlosslandshut.ch/de/museum-ausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1669,21 +1599,21 @@
       "id": "urnaesch",
       "name": "Appenzeller Brauchtumsmuseum – Wildtiere und Jagd",
       "url": "https://www.museum-urnaesch.ch/museum/sonderausstellung",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 2,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://www.museum-urnaesch.ch/aktuelles/sonderausstellung/wild-wald-wir-wildtiere-und-jagd-erleben",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 2,
           "status": "reachable"
         },
         {
           "url": "https://www.museum-urnaesch.ch/museum/sonderausstellung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1693,21 +1623,21 @@
       "id": "fisch-caslano",
       "name": "Museo della pesca",
       "url": "https://www.museodellapesca.ch/informazioni-pratiche",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.museodellapesca.ch/informazioni-pratiche",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.museodellapesca.ch/programma",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1717,21 +1647,21 @@
       "id": "fisch-zug",
       "name": "Fischereimuseum Zug",
       "url": "https://www.fischereimuseumzug.ch/Home/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.fischereimuseumzug.ch/Home/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fischereimuseumzug.ch/Aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1741,34 +1671,34 @@
       "id": "fisch-netstal",
       "name": "Fischereimuseum Mettlen",
       "url": "https://www.fischereimuseum-glarus.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.fischereimuseum-glarus.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fischereimuseum-glarus.ch/veranstaltungen-sccg/galtür-2026",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "'ascii' codec can't encode character '\\xfc' in position 30: ordinal not in range(128)"
         },
         {
           "url": "https://www.fischereimuseum-glarus.ch/veranstaltungen-sccg/engadin-2026",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.fischereimuseum-glarus.ch/veranstaltungen-sccg/sitysee-sccg-2026",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1778,35 +1708,18 @@
       "id": "horse",
       "name": "Musée du cheval",
       "url": "https://www.museeducheval.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.museeducheval.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.museeducheval.ch/exposition-permanente/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.museeducheval.ch/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.museeducheval.ch/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -1814,30 +1727,18 @@
       "id": "mule",
       "name": "Maultier-Museum Schweiz",
       "url": "https://maultier-museum.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "structured_data_found",
-      "found": 1,
-      "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert; 1 Quellenfehler",
+      "status": "error",
+      "found": 0,
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://maultier-museum.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://maultier-museum.ch/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 1,
-          "status": "reachable"
-        },
-        {
-          "url": "https://maultier-museum.ch/agenda/tag-der-offenen-tuer-im-maultier-museum-toerbel/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
-          "note": "HTTP Error 404: Not Found"
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -1845,33 +1746,33 @@
       "id": "barryland",
       "name": "Barryland – Bernhardiner-Museum",
       "url": "https://www.barryland.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.barryland.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.barryland.ch/fr/decouvrir/exposition-temporaire-4384/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.barryland.ch/fr/decouvrir/exposition-gratuite-3307/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.barryland.ch/fr/experiences/programme-des-activites-594/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1881,7 +1782,7 @@
       "id": "bg-arosa",
       "name": "Alpengarten Arosa",
       "url": "https://www.alpengarten.agroscope.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -1889,10 +1790,10 @@
       "sources": [
         {
           "url": "https://www.alpengarten.agroscope.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
-          "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.alpengarten.agroscope.ch'. (_ssl.c:1011)>"
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -1900,35 +1801,18 @@
       "id": "bg-aubonne",
       "name": "Arboretum national du Vallon de l'Aubonne",
       "url": "https://www.arboretum.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.arboretum.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.arboretum.ch/exposition-temporaire/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.arboretum.ch/agenda-saison/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.arboretum.ch/les-newsletters/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -1936,7 +1820,7 @@
       "id": "bg-basel",
       "name": "Botanischer Garten der Universität Basel",
       "url": "https://botgarten.unibas.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -1944,7 +1828,7 @@
       "sources": [
         {
           "url": "https://botgarten.unibas.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -1955,18 +1839,17 @@
       "id": "bg-merian",
       "name": "Merian Gärten",
       "url": "https://www.meriangaerten.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": null,
-      "status": "error",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
+      "status": "page_reachable_no_structured_events",
       "found": 0,
-      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
+      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.meriangaerten.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "error",
-          "note": "Weiterleitung ausserhalb der offiziellen Domain"
+          "status": "reachable"
         }
       ]
     },
@@ -1974,15 +1857,15 @@
       "id": "bg-bern",
       "name": "Botanischer Garten der Universität Bern",
       "url": "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.boga.unibe.ch/agenda/ausstellungen/index_ger.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -1992,7 +1875,7 @@
       "id": "bg-linnaea",
       "name": "Jardin botanique alpin La Linnaea",
       "url": "https://www.jardin-linnaea.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2000,10 +1883,10 @@
       "sources": [
         {
           "url": "https://www.jardin-linnaea.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
-          "note": "Weiterleitung ausserhalb der offiziellen Domain"
+          "note": "The read operation timed out"
         }
       ]
     },
@@ -2011,29 +1894,18 @@
       "id": "bg-florealpe",
       "name": "Jardin botanique alpin Flore-Alpe",
       "url": "https://www.flore-alpe.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.flore-alpe.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.flore-alpe.ch/fr/activites-page/autres/expotemp/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.flore-alpe.ch/programmes_interreg",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -2041,35 +1913,18 @@
       "id": "bg-davos",
       "name": "Alpinum Schatzalp",
       "url": "https://www.alpinum.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.alpinum.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://alpinum.ch/jahresprogramm/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://alpinum.ch/events-und-fuehrungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://alpinum.ch/garten-news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -2077,15 +1932,15 @@
       "id": "bg-erschmatt",
       "name": "Sortengarten Erschmatt",
       "url": "https://www.sortengarten.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.sortengarten.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2095,35 +1950,18 @@
       "id": "bg-fr",
       "name": "Jardin botanique de l’Université de Fribourg",
       "url": "https://www.unifr.ch/jardin-botanique/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.unifr.ch/jardin-botanique/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.unifr.ch/timetable/fr/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.unifr.ch/jardin-botanique/fr/actu/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.unifr.ch/jardin-botanique/fr/actu/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -2131,7 +1969,7 @@
       "id": "bg-ge",
       "name": "Conservatoire et Jardin botaniques de Genève",
       "url": "https://www.jardinbotaniquegeneve.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2139,7 +1977,7 @@
       "sources": [
         {
           "url": "https://www.jardinbotaniquegeneve.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2150,21 +1988,21 @@
       "id": "bg-grueningen",
       "name": "Botanischer Garten Grüningen",
       "url": "https://www.botanischer-garten.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.botanischer-garten.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.botanischer-garten.ch/events/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2174,33 +2012,33 @@
       "id": "bg-brissago",
       "name": "Isole di Brissago – Parco botanico",
       "url": "https://www.isoledibrissago.ti.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.isoledibrissago.ti.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.isoledibrissago.ti.ch/it/attivita-e-eventi/per-tutti",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.isoledibrissago.ti.ch/it/attivita-e-eventi/per-i-gruppi",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.isoledibrissago.ti.ch/it/attivita-e-eventi/per-le-scuole",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2210,21 +2048,15 @@
       "id": "papiliorama",
       "name": "Papiliorama & Nocturama",
       "url": "https://www.papiliorama.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.papiliorama.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.papiliorama.ch/events-2/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2234,15 +2066,15 @@
       "id": "bg-meyrin",
       "name": "Jardin botanique alpin de Meyrin",
       "url": "https://www.meyrin.ch/fr/jbam",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.meyrin.ch/fr/jbam",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2252,7 +2084,7 @@
       "id": "bg-ne",
       "name": "Jardin botanique de Neuchâtel",
       "url": "https://www.jbneuchatel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2260,7 +2092,7 @@
       "sources": [
         {
           "url": "https://www.jbneuchatel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2271,15 +2103,15 @@
       "id": "bg-jurassica",
       "name": "JURASSICA Jardin botanique",
       "url": "https://www.jurassica.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.jurassica.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2289,33 +2121,33 @@
       "id": "bg-prangins",
       "name": "Potager historique du Château de Prangins",
       "url": "https://www.chateaudeprangins.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.chateaudeprangins.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.chateaudeprangins.ch/de/ihr-besuch",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.chateaudeprangins.ch/de/ausstellungen/dauerausstellungen/indiennes/indiennes",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.chateaudeprangins.ch/de/ausstellungen/dauerausstellungen/decors/decors",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2325,7 +2157,7 @@
       "id": "bg-rambertia",
       "name": "Jardin alpin La Rambertia",
       "url": "https://www.rambertia.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2333,7 +2165,7 @@
       "sources": [
         {
           "url": "https://www.rambertia.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
@@ -2344,21 +2176,21 @@
       "id": "bg-schynige",
       "name": "Alpengarten Schynige Platte",
       "url": "https://www.alpengarten.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.alpengarten.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://alpengarten.ch/de/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2368,21 +2200,15 @@
       "id": "bg-weissenstein",
       "name": "Juragarten Weissenstein",
       "url": "https://www.pro-weissenstein.ch/juragarten/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.pro-weissenstein.ch/juragarten/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.pro-weissenstein.ch/agenda/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2392,7 +2218,7 @@
       "id": "bg-sg",
       "name": "Botanischer Garten St. Gallen",
       "url": "https://www.botanischergarten.stadt.sg.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2400,7 +2226,7 @@
       "sources": [
         {
           "url": "https://www.botanischergarten.stadt.sg.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2411,27 +2237,27 @@
       "id": "bg-sttriphon",
       "name": "Jardin botanique de Saint-Triphon",
       "url": "https://www.ollon.ch/n427/jardin-botanique-de-st-triphon.html",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.ollon.ch/n427/jardin-botanique-de-st-triphon.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.ollon.ch/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.ollon.ch/N14381/agenda-culturel-et-sportif-en-vigueur.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2441,33 +2267,33 @@
       "id": "bg-gruental",
       "name": "Gärten im Grüental – ZHAW",
       "url": "https://www.zhaw.ch/iunr/gaerten",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zhaw.ch/iunr/gaerten",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zhaw.ch/de/lsfm/studium/bachelor/informationsveranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zhaw.ch/de/lsfm/studium/master/preneurship/info-event",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zhaw.ch/de/lsfm/forschung/chemie-und-biotechnologie/ccbio-competence-center/news-archiv",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2477,7 +2303,7 @@
       "id": "bg-zh",
       "name": "Botanischer Garten der UZH",
       "url": "https://www.bg.uzh.ch/de/aktuell/Ausstellungen.html",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2485,7 +2311,7 @@
       "sources": [
         {
           "url": "https://www.bg.uzh.ch/de/aktuell/Ausstellungen.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2496,7 +2322,7 @@
       "id": "bg-old-zh",
       "name": "Alter Botanischer Garten Zürich",
       "url": "https://www.bg.uzh.ch/de/besuchen/altergarten.html",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2504,7 +2330,7 @@
       "sources": [
         {
           "url": "https://www.bg.uzh.ch/de/besuchen/altergarten.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2515,7 +2341,7 @@
       "id": "bg-sukkulenten",
       "name": "Sukkulenten-Sammlung Zürich",
       "url": "https://www.stadt-zuerich.ch/sukkulenten",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -2523,7 +2349,7 @@
       "sources": [
         {
           "url": "https://www.stadt-zuerich.ch/sukkulenten",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error timed out>"
@@ -2534,33 +2360,33 @@
       "id": "zoo-zh",
       "name": "Zoo Zürich",
       "url": "https://www.zoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://zoo.ch/zoonews",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://zoo.ch/erlebnisse-events/agenda",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://zoo.ch/erlebnisse-events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2570,33 +2396,33 @@
       "id": "enea",
       "name": "Enea Baummuseum und Arboretum",
       "url": "https://www.enea.ch/baummuseum/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.enea.ch/baummuseum/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.enea.ch/events/raumlichkeiten-rapperswil-jona/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.enea.ch/einblick/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.enea.ch/news/unser-gartenbuch-enea-private-gardens-ist-zweiter-auflage-wieder-bei-uns-deutscher-und-englischer-sprache-erhaeltlich-preis-chf-137/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2606,29 +2432,18 @@
       "id": "aquatis",
       "name": "AQUATIS Aquarium-Vivarium",
       "url": "https://www.aquatis.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.aquatis.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.aquatis.ch/conservation/aquanews",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.aquatis.ch/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -2636,27 +2451,27 @@
       "id": "zoo-basel",
       "name": "Zoo Basel",
       "url": "https://www.zoobasel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zoobasel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoobasel.ch/de/aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoobasel.ch/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2666,33 +2481,15 @@
       "id": "zoo-bern",
       "name": "Tierpark Bern – Dählhölzli und BärenPark",
       "url": "https://www.tierpark-bern.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tierpark-bern.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://tierpark-bern.ch/aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://tierpark-bern.ch/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://tierpark-bern.ch/aktuelles/blog/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2702,33 +2499,15 @@
       "id": "goldau",
       "name": "Natur- und Tierpark Goldau",
       "url": "https://www.tierpark.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tierpark.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.tierpark.ch/tierpark-besuch/highlights-ausstellungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.tierpark.ch/news/webcams/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.tierpark.ch/news/bienen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2738,35 +2517,18 @@
       "id": "walter",
       "name": "Walter Zoo",
       "url": "https://www.walterzoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.walterzoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.walterzoo.ch/erlebnis-events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.walterzoo.ch/unser-zoo",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.walterzoo.ch/unser-zoo-1/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -2774,17 +2536,18 @@
       "id": "langen",
       "name": "Wildnispark Zürich – Langenberg",
       "url": "https://www.wildnispark.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.wildnispark.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -2792,17 +2555,18 @@
       "id": "sihlwald",
       "name": "Wildnispark Zürich – Besucherzentrum Sihlwald",
       "url": "https://www.wildnispark.ch/de/parkbesuch/besucherzentrum-sihlwald",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.wildnispark.ch/de/parkbesuch/besucherzentrum-sihlwald",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -2810,15 +2574,15 @@
       "id": "servion",
       "name": "Zoo de Servion",
       "url": "https://www.zoo-servion.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zoo-servion.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2828,15 +2592,15 @@
       "id": "bruderhaus",
       "name": "Wildpark Bruderhaus",
       "url": "https://stadt.winterthur.ch/themen/freizeit-sport/parkanlagen-spielplaetze-wanderwege/wildpark-bruderhaus",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://stadt.winterthur.ch/themen/freizeit-sport/parkanlagen-spielplaetze-wanderwege/wildpark-bruderhaus",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2846,21 +2610,21 @@
       "id": "peterpaul",
       "name": "Wildpark Peter und Paul",
       "url": "https://www.wildpark-peterundpaul.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.wildpark-peterundpaul.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.wildpark-peterundpaul.ch/archiv-aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2870,15 +2634,15 @@
       "id": "tierpark-biel",
       "name": "Tierpark Biel",
       "url": "https://www.tierpark-biel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tierpark-biel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2888,33 +2652,33 @@
       "id": "al-maglio",
       "name": "Zoo al Maglio",
       "url": "https://www.zooalmaglio.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 93,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://www.zooalmaglio.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zooalmaglio.ch/programma-black-and-white/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zooalmaglio.ch/eventi/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 117,
           "status": "reachable"
         },
         {
           "url": "https://www.zooalmaglio.ch/event/zoo-camp-2/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 1,
           "status": "reachable"
         }
@@ -2924,27 +2688,27 @@
       "id": "lange-erlen",
       "name": "Tierpark Lange Erlen",
       "url": "https://www.erlen-verein.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.erlen-verein.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.erlen-verein.ch/erleben/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.erlen-verein.ch/erleben/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2954,27 +2718,27 @@
       "id": "knie",
       "name": "Knies Kinderzoo",
       "url": "https://www.knieskinderzoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.knieskinderzoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.knieskinderzoo.ch/tagesprogramm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.knieskinderzoo.ch/newsletter-archiv",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -2984,15 +2748,15 @@
       "id": "roggenhausen",
       "name": "Wildpark Roggenhausen",
       "url": "https://www.roggenhausen.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.roggenhausen.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3002,21 +2766,21 @@
       "id": "plaettli",
       "name": "Plättli Zoo",
       "url": "https://www.plaettli-zoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.plaettli-zoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.plaettli-zoo.ch/blog",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3026,7 +2790,7 @@
       "id": "kamelhof",
       "name": "Kamelhof Olmerswil",
       "url": "https://www.kamelhof.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -3034,7 +2798,7 @@
       "sources": [
         {
           "url": "https://www.kamelhof.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "Weiterleitung ausserhalb der offiziellen Domain"
@@ -3045,21 +2809,21 @@
       "id": "bioparc",
       "name": "Bioparc Genève",
       "url": "https://www.bioparc-geneve.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.bioparc-geneve.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://bioparc-geneve.ch/actualites/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3069,15 +2833,15 @@
       "id": "tier-lang",
       "name": "Tierpark Langenthal",
       "url": "https://www.langenthal.ch/sehenswuerdigkeiten/4791",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.langenthal.ch/sehenswuerdigkeiten/4791",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3087,33 +2851,33 @@
       "id": "weihermaetteli",
       "name": "Tierpark Weihermätteli",
       "url": "https://www.tierpark-weihermaetteli.ch/besucher-infos/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tierpark-weihermaetteli.ch/besucher-infos/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.tierpark-weihermaetteli.ch/aktuelles/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.tierpark-weihermaetteli.ch/aktuelles/jungtiere-1/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.tierpark-weihermaetteli.ch/aktuelles/news-1/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3123,27 +2887,27 @@
       "id": "garenne",
       "name": "Zoo La Garenne",
       "url": "https://www.lagarenne.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.lagarenne.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.lagarenne.ch/soins-conservation-et-reintroduction/programmes-de-reproduction-et-reintroduction-des-especes/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.lagarenne.ch/culture-mediation-scientifique/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3153,21 +2917,21 @@
       "id": "tropiquarium",
       "name": "Tropiquarium de Servion",
       "url": "https://www.tropiquarium.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.tropiquarium.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.tropiquarium.ch/actualites/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3177,29 +2941,18 @@
       "id": "juraparc",
       "name": "Juraparc",
       "url": "https://www.juraparc.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.juraparc.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.juraparc.ch/actualites/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.juraparc.ch/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -3207,33 +2960,33 @@
       "id": "marecottes",
       "name": "Zoo des Marécottes",
       "url": "https://www.zoo-alpin.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zoo-alpin.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-alpin.ch/fr/infos-pratiques/actualites/actualites-zoo-lm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-alpin.ch/fr/experiences/agenda-region-lv/agenda-region-home-page-lm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-alpin.ch/fr/agenda-region-home-page-lm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3243,33 +2996,15 @@
       "id": "sikypark",
       "name": "Sikypark – Schweizer Tierrettungspark",
       "url": "https://www.sikypark.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.sikypark.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.sikypark.ch/parkbesuch/jahresprogramm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.sikypark.ch/ueber-uns/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.sikypark.ch/ueber-uns/anmeldung-newsletter",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3279,33 +3014,33 @@
       "id": "hasel",
       "name": "Zoo Hasel",
       "url": "https://www.zoo-hasel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zoo-hasel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-hasel.ch/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-hasel.ch/angebot/auswartsevents-2/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.zoo-hasel.ch/gallerie/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3315,29 +3050,18 @@
       "id": "heitern",
       "name": "Wildpark Heitern und Volière",
       "url": "https://www.zofingen.ch/freizeit/freizeitangebote/hirschpark-voliere.html/214",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.zofingen.ch/freizeit/freizeitangebote/hirschpark-voliere.html/214",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.zofingen.ch/politik/aktuell.html/72",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.zofingen.ch/freizeit/veranstaltungen.html/51",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -3345,15 +3069,15 @@
       "id": "tonis",
       "name": "Toni's Zoo",
       "url": "https://www.toniszoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.toniszoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3363,15 +3087,15 @@
       "id": "schlangen",
       "name": "Schlangenzoo Eschlikon",
       "url": "https://www.schlangenzoo.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.schlangenzoo.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3381,33 +3105,15 @@
       "id": "hirsch-lu",
       "name": "Hirschpark Luzern",
       "url": "https://www.hirschpark-luzern.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.hirschpark-luzern.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.hirschpark-luzern.ch/aktuelles",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.hirschpark-luzern.ch/veranstaltungskalender",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.hirschpark-luzern.ch/aktuelles/125-wir-suchen-dich",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3417,15 +3123,15 @@
       "id": "tier-zurzach",
       "name": "Tierpark Bad Zurzach",
       "url": "https://tierpark-badzurzach.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://tierpark-badzurzach.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3435,15 +3141,15 @@
       "id": "tier-kreuzlingen",
       "name": "Tierpark Kreuzlingen",
       "url": "https://tierpark-kreuzlingen.ch/park/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://tierpark-kreuzlingen.ch/park/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3453,15 +3159,15 @@
       "id": "wannenwis",
       "name": "Erlebnisbauernhof Wannenwis",
       "url": "https://wannenwis.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://wannenwis.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3471,7 +3177,7 @@
       "id": "ambigua",
       "name": "Vogelpark Ambigua",
       "url": "https://www.ambigua.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -3479,7 +3185,7 @@
       "sources": [
         {
           "url": "https://www.ambigua.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "<urlopen error [Errno -2] Name or service not known>"
@@ -3490,35 +3196,18 @@
       "id": "seeteufel",
       "name": "Erlebniswelt Seeteufel",
       "url": "https://www.seeteufel.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.seeteufel.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.seeteufel.ch/de/aktuelles/winterpause-2026-2027",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.seeteufel.ch/de/aktuelles/unsere-indoor-spielhalle",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.seeteufel.ch/de/aktuelles/zahlreiche-attraktionen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -3526,21 +3215,21 @@
       "id": "jeuss",
       "name": "Tierpark Jeuss",
       "url": "https://tierpark-jeuss.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://tierpark-jeuss.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://tierpark-jeuss.ch/news",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3550,15 +3239,15 @@
       "id": "voliere-zug",
       "name": "Volière Zug",
       "url": "https://voliere-zug.jimdoweb.com/volieren/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://voliere-zug.jimdoweb.com/volieren/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3568,21 +3257,21 @@
       "id": "sitterdorf",
       "name": "Freizeitpark und Minizoo Sitterdorf",
       "url": "https://www.erlebnisflugplatz.ch/deu/freizeitpark.shtml",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.erlebnisflugplatz.ch/deu/freizeitpark.shtml",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.erlebnisflugplatz.ch/deu/events.shtml",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3592,17 +3281,18 @@
       "id": "petit-oiseau",
       "name": "Cabane du Petit-Oiseau",
       "url": "https://www.rathvel.ch/ete/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.rathvel.ch/ete/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -3610,17 +3300,18 @@
       "id": "bird-lasauge",
       "name": "BirdLife-Naturzentrum La Sauge",
       "url": "https://www.birdlife.ch/lasauge",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.birdlife.ch/lasauge",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -3628,35 +3319,18 @@
       "id": "bird-klingnau",
       "name": "BirdLife-Naturzentrum Klingnauer Stausee",
       "url": "https://naturzentrum-klingnauerstausee.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://naturzentrum-klingnauerstausee.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturzentrum-klingnauerstausee.ch/newsletter-abonnieren",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturzentrum-klingnauerstausee.ch/ausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturzentrum-klingnauerstausee.ch/events",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -3664,17 +3338,18 @@
       "id": "bird-pfaeffikon",
       "name": "Naturzentrum Pfäffikersee",
       "url": "https://naturzentrum-pfaeffikersee.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "structured_data_found",
-      "found": 3,
-      "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
+      "status": "error",
+      "found": 0,
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://naturzentrum-pfaeffikersee.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 3,
-          "status": "reachable"
+          "checked_at": "2026-12-26T10:59:33+00:00",
+          "found": 0,
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -3682,33 +3357,33 @@
       "id": "aletsch",
       "name": "Pro Natura Zentrum Aletsch",
       "url": "https://www.pronatura-aletsch.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.pronatura-aletsch.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-aletsch.ch/de/feste-veranstaltungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-aletsch.ch/de/unser-saisonprogramm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-aletsch.ch/de/newsletteranmeldung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3718,33 +3393,33 @@
       "id": "champ-pittet",
       "name": "Centre Pro Natura de Champ-Pittet",
       "url": "https://www.pronatura-champ-pittet.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 1,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://www.pronatura-champ-pittet.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-champ-pittet.ch/de/ausstellungen",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-champ-pittet.ch/de/saisonprogramm",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.pronatura-champ-pittet.ch/de/ausstellung-wer-lebt-hier",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 1,
           "status": "reachable"
         }
@@ -3754,35 +3429,18 @@
       "id": "cerlatez",
       "name": "Centre Nature Les Cerlatez",
       "url": "https://www.centre-cerlatez.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.centre-cerlatez.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.centre-cerlatez.ch/exposition",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.centre-cerlatez.ch/exposition/exposition-actuelle",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://www.centre-cerlatez.ch/exposition/accueil-boutique",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -3790,29 +3448,18 @@
       "id": "glarnerland",
       "name": "Naturzentrum Glarnerland",
       "url": "https://www.naturzentrumglarnerland.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
-      "status": "page_reachable_no_structured_events",
+      "status": "error",
       "found": 0,
-      "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
+      "note": "Keine Quelle erfolgreich erreicht; 1 Quellenfehler",
       "sources": [
         {
           "url": "https://www.naturzentrumglarnerland.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturzentrumglarnerland.ch/ausflug-tipps/agenda",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
-        },
-        {
-          "url": "https://naturzentrumglarnerland.ch/naturzentrum/ausstellung",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "found": 0,
-          "status": "reachable"
+          "status": "error",
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -3820,7 +3467,7 @@
       "id": "silberweide",
       "name": "Naturstation Silberweide",
       "url": "https://www.silberweide.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -3828,7 +3475,7 @@
       "sources": [
         {
           "url": "https://www.silberweide.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "Weiterleitung ausserhalb der offiziellen Domain"
@@ -3839,33 +3486,33 @@
       "id": "thurauen",
       "name": "Naturzentrum Thurauen",
       "url": "https://www.naturzentrum-thurauen.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "structured_data_found",
       "found": 5,
       "note": "Teilweise ausgelesen; Vollständigkeit nicht garantiert",
       "sources": [
         {
           "url": "https://www.naturzentrum-thurauen.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 3,
           "status": "reachable"
         },
         {
           "url": "https://naturzentrum-thurauen.ch/veranstaltungen/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 5,
           "status": "reachable"
         },
         {
           "url": "https://naturzentrum-thurauen.ch/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://naturzentrum-thurauen.ch/events/lehrpersonen-weiterbildung-biber-433/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 1,
           "status": "reachable"
         }
@@ -3875,7 +3522,7 @@
       "id": "rivière",
       "name": "Maison de la Rivière",
       "url": "https://www.maisondelariviere.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "error",
       "found": 0,
@@ -3883,7 +3530,7 @@
       "sources": [
         {
           "url": "https://www.maisondelariviere.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "error",
           "note": "HTTP Error 403: Forbidden"
@@ -3894,33 +3541,33 @@
       "id": "vogelwarte",
       "name": "Schweizerische Vogelwarte – Besuchszentrum",
       "url": "https://www.vogelwarte.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.vogelwarte.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.vogelwarte.ch/de/informieren/news/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.vogelwarte.ch/de/informieren/events/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         },
         {
           "url": "https://www.vogelwarte.ch/de/informieren/newsletter/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3930,15 +3577,15 @@
       "id": "zpk-botanik",
       "name": "Zentrum Paul Klee – botanische Themenausstellung",
       "url": "https://www.zpk.org/de/ausstellung/roberto-burle-marx",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.zpk.org/de/ausstellung/roberto-burle-marx",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3948,15 +3595,15 @@
       "id": "hoher-kasten",
       "name": "Alpengarten Hoher Kasten",
       "url": "https://www.hoherkasten.ch/entdecken/aktivitaeten/alpengarten/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://www.hoherkasten.ch/entdecken/aktivitaeten/alpengarten/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3966,15 +3613,15 @@
       "id": "blankenstein",
       "name": "Tiergehege Blankenstein im Promenadenpark",
       "url": "https://gehegeblankenstein.wixsite.com/tiergehege",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "page_reachable_no_structured_events",
       "found": 0,
       "note": "Keine Termine maschinell erkannt; manuelle Prüfung nötig",
       "sources": [
         {
           "url": "https://gehegeblankenstein.wixsite.com/tiergehege",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "found": 0,
           "status": "reachable"
         }
@@ -3984,17 +3631,17 @@
       "id": "ge",
       "name": "Muséum d'histoire naturelle de Genève",
       "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "b95d7ece0cae1869bcc1356ba050126d6bf4e5bf0da02e07fd116bbd7223c5e9",
           "changed": false
         }
@@ -4004,25 +3651,25 @@
       "id": "min-urner",
       "name": "Urner Mineralien-Museum",
       "url": "https://www.museen-uri.ch/museen/urner-mineralienmuseum",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.museums.ch/de/museumsbesuch/museen/museen/urner-mineralien-museum-2303.html",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "025673a7bb6dae52d4fd93cad8cd9fd317cf0bcf982c01751cd7d37ac6a3e4ed",
           "changed": false
         },
         {
           "url": "https://www.museen-uri.ch/museen/urner-mineralienmuseum",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "bef2fd70c6e3bbcbf78d5d816110b0167b76466204e1889613ead696ad879dd9",
           "changed": false
         }
@@ -4032,7 +3679,7 @@
       "id": "steinarena",
       "name": "Arena der Steine",
       "url": "https://www.myswitzerland.com/de-ch/erlebnisse/arena-der-steine/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "directory_only",
       "found": 0,
@@ -4040,7 +3687,7 @@
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4048,7 +3695,7 @@
         },
         {
           "url": "https://www.myswitzerland.com/de-ch/erlebnisse/arena-der-steine/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4060,15 +3707,15 @@
       "id": "min-semione",
       "name": "Collezione di minerali e fossili",
       "url": "https://www.blenioviva.ch/it/offerte/museo-fossili-e-minerali",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4076,9 +3723,9 @@
         },
         {
           "url": "https://www.blenioviva.ch/it/offerte/museo-fossili-e-minerali",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "04a7f6658f5ec93a96a78ff034ab3eb44ac15900dc0d57744fcf67b24b665c1c",
           "changed": false
         }
@@ -4088,15 +3735,15 @@
       "id": "geo-hauderes",
       "name": "Centre de géologie et glaciologie",
       "url": "https://www.evolene-region.ch/fr/centre-de-geologie-et-de-glaciologie-fp31945",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4104,9 +3751,9 @@
         },
         {
           "url": "https://www.evolene-region.ch/fr/centre-de-geologie-et-de-glaciologie-fp31945",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "568ffec26c7ec055271f854174bacaec0f773793019aafef83ca346a932a132f",
           "changed": false
         }
@@ -4116,15 +3763,15 @@
       "id": "altdorf",
       "name": "Naturkundliche Sammlung Altdorf",
       "url": "https://www.museen-uri.ch/museen/naturkundemuseum-kollegium",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4132,9 +3779,9 @@
         },
         {
           "url": "https://www.museen-uri.ch/museen/naturkundemuseum-kollegium",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "c778fbd179a040a3e100935519ae98bd453072b4532e9c6cde94e5b52301835b",
           "changed": false
         }
@@ -4144,17 +3791,17 @@
       "id": "bg-unteraegeri",
       "name": "Alpengarten Theresiapark",
       "url": "https://hortusbotanicushelveticus.ch/gaerten-3/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://hortusbotanicushelveticus.ch/gaerten-3/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "3b3fff9f71392e9e8837e3117d37960732decfc1c2cddfd8a520d5946d6e4750",
           "changed": false
         }
@@ -4164,15 +3811,15 @@
       "id": "rinerhorn",
       "name": "Alpenstreichelzoo Rinerhorn",
       "url": "https://www.davos.ch/erleben/familien/spielplaetze/spielplatz-davos-rinerhorn",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4180,9 +3827,9 @@
         },
         {
           "url": "https://www.davos.ch/erleben/familien/spielplaetze/spielplatz-davos-rinerhorn",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "e62b4e4fd78307a543f583c62c0e78018f7da76c5bf97c6576dbf616c130567d",
           "changed": false
         }
@@ -4192,15 +3839,15 @@
       "id": "augusta",
       "name": "Tierpark Augusta Raurica",
       "url": "https://www.augustaraurica.ch/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4208,9 +3855,9 @@
         },
         {
           "url": "https://www.augustaraurica.ch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "d068d31b6c1fa8f24358e6aabdc9e98e99547f3b1f3326eadd270120b168948a",
           "changed": false
         }
@@ -4220,7 +3867,7 @@
       "id": "bird-neerach",
       "name": "BirdLife-Naturzentrum Neeracherried",
       "url": "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": "2026-12-25T10:33:25+00:00",
       "status": "directory_only",
       "found": 0,
@@ -4228,11 +3875,11 @@
       "sources": [
         {
           "url": "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
-          "checked_at": "2026-12-25T10:33:25+00:00",
-          "status": "reachable",
+          "checked_at": "2026-12-26T10:59:33+00:00",
+          "status": "error",
           "last_success": "2026-12-25T10:33:25+00:00",
           "digest": "f9dde7725b0397234e187cc28d42aea91bd47898cdf98c96381c3fb74cad1c6a",
-          "changed": false
+          "note": "<urlopen error timed out>"
         }
       ]
     },
@@ -4240,7 +3887,7 @@
       "id": "schollenmuehle",
       "name": "Naturzentrum Schollenmühle",
       "url": "https://www.myswitzerland.com/de-de/erlebnisse/naturzentrum-schollenmuehle-1/",
-      "checked_at": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
       "last_success": null,
       "status": "directory_only",
       "found": 0,
@@ -4248,7 +3895,7 @@
       "sources": [
         {
           "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4256,7 +3903,7 @@
         },
         {
           "url": "https://www.myswitzerland.com/de-de/erlebnisse/naturzentrum-schollenmuehle-1/",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "error",
           "last_success": null,
           "digest": null,
@@ -4268,17 +3915,17 @@
       "id": "museum-ow",
       "name": "Museum Obwalden – regionale Naturthemen",
       "url": "https://www.museum-obwalden.ch/faq",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.museum-obwalden.ch/faq",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "7e381fc92cb3c5d30023cfa8499168d3b8d2cccc2aa4767f3c99807db1e4841c",
           "changed": false
         }
@@ -4288,17 +3935,17 @@
       "id": "wirzweli",
       "name": "Eulenpfad und Tiererlebnisse Wirzweli",
       "url": "https://www.nidwalden.com/de/regionen/regionen-partner/dallenwil-wirzweli",
-      "checked_at": "2026-12-25T10:33:25+00:00",
-      "last_success": "2026-12-25T10:33:25+00:00",
+      "checked_at": "2026-12-26T10:59:33+00:00",
+      "last_success": "2026-12-26T10:59:33+00:00",
       "status": "directory_only",
       "found": 0,
       "note": "Verzeichnis geprüft; keine eindeutige Betreiber-Terminquelle eingerichtet.",
       "sources": [
         {
           "url": "https://www.nidwalden.com/de/regionen/regionen-partner/dallenwil-wirzweli",
-          "checked_at": "2026-12-25T10:33:25+00:00",
+          "checked_at": "2026-12-26T10:59:33+00:00",
           "status": "reachable",
-          "last_success": "2026-12-25T10:33:25+00:00",
+          "last_success": "2026-12-26T10:59:33+00:00",
           "digest": "33ae04cdc8b83e2bc78c68d34cffd6dacf8f2d67faf2f14e6880421a63a18f40",
           "changed": false
         }
@@ -4310,120 +3957,120 @@
     "checked": 145,
     "directory_checked": 13,
     "unconfigured": 13,
-    "structured": 8,
-    "needs_review": 114,
-    "errors": 23,
+    "structured": 6,
+    "needs_review": 95,
+    "errors": 44,
     "events": 156
   },
   "registry": {
     "sources": [
       {
         "url": "https://hortusbotanicushelveticus.ch/gaerten-3/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "3b3fff9f71392e9e8837e3117d37960732decfc1c2cddfd8a520d5946d6e4750",
         "changed": false
       },
       {
         "url": "https://www.augustaraurica.ch/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "d068d31b6c1fa8f24358e6aabdc9e98e99547f3b1f3326eadd270120b168948a",
         "changed": false
       },
       {
         "url": "https://www.birdlife.ch/index.php/de/content/birdlife-naturzentren",
-        "checked_at": "2026-12-25T10:33:25+00:00",
-        "status": "reachable",
+        "checked_at": "2026-12-26T10:59:33+00:00",
+        "status": "error",
         "last_success": "2026-12-25T10:33:25+00:00",
         "digest": "f9dde7725b0397234e187cc28d42aea91bd47898cdf98c96381c3fb74cad1c6a",
-        "changed": false
+        "note": "<urlopen error timed out>"
       },
       {
         "url": "https://www.blenioviva.ch/it/offerte/museo-fossili-e-minerali",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "04a7f6658f5ec93a96a78ff034ab3eb44ac15900dc0d57744fcf67b24b665c1c",
         "changed": false
       },
       {
         "url": "https://www.davos.ch/erleben/familien/spielplaetze/spielplatz-davos-rinerhorn",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "e62b4e4fd78307a543f583c62c0e78018f7da76c5bf97c6576dbf616c130567d",
         "changed": false
       },
       {
         "url": "https://www.evolene-region.ch/fr/centre-de-geologie-et-de-glaciologie-fp31945",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "568ffec26c7ec055271f854174bacaec0f773793019aafef83ca346a932a132f",
         "changed": false
       },
       {
         "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "b95d7ece0cae1869bcc1356ba050126d6bf4e5bf0da02e07fd116bbd7223c5e9",
         "changed": false
       },
       {
         "url": "https://www.isil.nb.admin.ch/de/?type=museum",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "2ecbd30d944645487f0ccbb9ec28ad187140758ba8fe1182771d2a9ddc134d95",
         "changed": false
       },
       {
         "url": "https://www.museen-uri.ch/museen/naturkundemuseum-kollegium",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "c778fbd179a040a3e100935519ae98bd453072b4532e9c6cde94e5b52301835b",
         "changed": false
       },
       {
         "url": "https://www.museen-uri.ch/museen/urner-mineralienmuseum",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "bef2fd70c6e3bbcbf78d5d816110b0167b76466204e1889613ead696ad879dd9",
         "changed": false
       },
       {
         "url": "https://www.museum-obwalden.ch/faq",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "7e381fc92cb3c5d30023cfa8499168d3b8d2cccc2aa4767f3c99807db1e4841c",
         "changed": false
       },
       {
         "url": "https://www.museums.ch/de/museumsbesuch/museen/museen-1852.html",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "f9fe062757b07da2e6ebde4c7d5ba7e66d7a159940b216a8db08f78f73d1e87b",
         "changed": false
       },
       {
         "url": "https://www.museums.ch/de/museumsbesuch/museen/museen/urner-mineralien-museum-2303.html",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "025673a7bb6dae52d4fd93cad8cd9fd317cf0bcf982c01751cd7d37ac6a3e4ed",
         "changed": false
       },
       {
         "url": "https://www.myswitzerland.com/de-ch/erlebnisse/arena-der-steine/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "error",
         "last_success": null,
         "digest": null,
@@ -4431,7 +4078,7 @@
       },
       {
         "url": "https://www.myswitzerland.com/de-ch/erlebnisse/sommer-herbst/zoo-tiererlebnisse/zoos-suche/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "error",
         "last_success": null,
         "digest": null,
@@ -4439,7 +4086,7 @@
       },
       {
         "url": "https://www.myswitzerland.com/de-de/erlebnisse/naturzentrum-schollenmuehle-1/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "error",
         "last_success": null,
         "digest": null,
@@ -4447,7 +4094,7 @@
       },
       {
         "url": "https://www.myswitzerland.com/de/erlebnisse/staedte-kultur/museen/museen-suche/naturhistorisch/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "error",
         "last_success": null,
         "digest": null,
@@ -4455,23 +4102,23 @@
       },
       {
         "url": "https://www.naturzentren.ch/",
-        "checked_at": "2026-12-25T10:33:25+00:00",
-        "status": "reachable",
+        "checked_at": "2026-12-26T10:59:33+00:00",
+        "status": "error",
         "last_success": "2026-12-25T10:33:25+00:00",
         "digest": "3b20a831d41470bfa5270a94a58e32e7d5cdc1fa467a8a8f2bd1e926cd8f9d58",
-        "changed": false
+        "note": "<urlopen error timed out>"
       },
       {
         "url": "https://www.nidwalden.com/de/regionen/regionen-partner/dallenwil-wirzweli",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "33ae04cdc8b83e2bc78c68d34cffd6dacf8f2d67faf2f14e6880421a63a18f40",
         "changed": false
       },
       {
         "url": "https://www.pronatura.ch/de/zentren",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "error",
         "last_success": null,
         "digest": null,
@@ -4479,17 +4126,17 @@
       },
       {
         "url": "https://www.wzs.ch/institutionen",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "4d68443e8c37d120e9792b2347ce8f6f66ab9c6a829b0a10780faed6a2788a12",
         "changed": false
       },
       {
         "url": "https://zoos.ch/mitglieder",
-        "checked_at": "2026-12-25T10:33:25+00:00",
+        "checked_at": "2026-12-26T10:59:33+00:00",
         "status": "reachable",
-        "last_success": "2026-12-25T10:33:25+00:00",
+        "last_success": "2026-12-26T10:59:33+00:00",
         "digest": "b180a98035b2262c6da3137783ce6c632e11f4a3f7dc807f712f2dd0283a9c84",
         "changed": false
       }

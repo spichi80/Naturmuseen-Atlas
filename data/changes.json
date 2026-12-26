@@ -1682,5 +1682,39 @@
       "end": "2027-02-27",
       "cancelled": false
     }
+  },
+  {
+    "at": "2026-12-26T10:59:33+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. - Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-26T10:59:33+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    }
   }
 ]
