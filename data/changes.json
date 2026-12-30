@@ -1824,5 +1824,182 @@
       "end": "2027-02-07",
       "cancelled": null
     }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. - Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "1b508362536e3cceb7",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "b5d20858fc155b08d6",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "4a61d9e51c62f17c46",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "de5c8ab53b97873b24",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "5fe82ff5ec8a015246",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "8c0425f30790cadc4e",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "97f8200604993b262b",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Lemuri",
+    "before": null,
+    "after": {
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "f68a8b06920c2bee01",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leopardi delle nevi",
+    "before": null,
+    "after": {
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "84f99dbf6eab9d2105",
+    "museum_id": "al-maglio",
+    "title": "Giro Pony",
+    "before": null,
+    "after": {
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "edcfab8637b7cb5699",
+    "museum_id": "al-maglio",
+    "title": "Animal Experience – Caprette",
+    "before": null,
+    "after": {
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2026-12-30T11:54:03+00:00",
+    "type": "new",
+    "event_id": "60f9853a140c4e7011",
+    "museum_id": "al-maglio",
+    "title": "Animal Talk &#038; Experience – Leoni",
+    "before": null,
+    "after": {
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "cancelled": false
+    }
   }
 ]
