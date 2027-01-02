@@ -3102,5 +3102,45 @@
     "type": "registry_changed",
     "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
     "title": "Registerquelle verändert – Zuordnung prüfen"
+  },
+  {
+    "at": "2027-01-02T11:30:08+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. - Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    }
+  },
+  {
+    "at": "2027-01-02T11:30:08+00:00",
+    "type": "changed",
+    "event_id": "90debeb19583422f5c",
+    "museum_id": "urnaesch",
+    "title": "Wild. Wald. Wir. – Wildtiere und Jagd erleben",
+    "before": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": false
+    },
+    "after": {
+      "start": "2026-03-21",
+      "end": "2027-02-07",
+      "cancelled": null
+    }
+  },
+  {
+    "at": "2027-01-02T11:30:08+00:00",
+    "type": "registry_changed",
+    "url": "https://www.geneve.com/fr/attractions/detail/museum-dhistoire-naturelle",
+    "title": "Registerquelle verändert – Zuordnung prüfen"
   }
 ]
